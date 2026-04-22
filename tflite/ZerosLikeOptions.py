@@ -19,23 +19,23 @@ class ZerosLikeOptions(object):
     @classmethod
     def GetRootAsZerosLikeOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def ZerosLikeOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # ZerosLikeOptions
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def ZerosLikeOptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    ZerosLikeOptionsStart(builder)
+    pass
 
 def ZerosLikeOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ZerosLikeOptionsEnd(builder)
+    pass

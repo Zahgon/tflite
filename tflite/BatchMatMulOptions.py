@@ -19,10 +19,10 @@ class BatchMatMulOptions(object):
     @classmethod
     def GetRootAsBatchMatMulOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def BatchMatMulOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # BatchMatMulOptions
     def Init(self, buf, pos):
@@ -30,51 +30,42 @@ class BatchMatMulOptions(object):
 
     # BatchMatMulOptions
     def AdjX(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # BatchMatMulOptions
     def AdjY(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # BatchMatMulOptions
     def AsymmetricQuantizeInputs(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def BatchMatMulOptionsStart(builder):
-    builder.StartObject(3)
+    pass
 
 def Start(builder):
-    BatchMatMulOptionsStart(builder)
+    pass
 
 def BatchMatMulOptionsAddAdjX(builder, adjX):
-    builder.PrependBoolSlot(0, adjX, 0)
+    pass
 
 def AddAdjX(builder, adjX):
-    BatchMatMulOptionsAddAdjX(builder, adjX)
+    pass
 
 def BatchMatMulOptionsAddAdjY(builder, adjY):
-    builder.PrependBoolSlot(1, adjY, 0)
+    pass
 
 def AddAdjY(builder, adjY):
-    BatchMatMulOptionsAddAdjY(builder, adjY)
+    pass
 
 def BatchMatMulOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    builder.PrependBoolSlot(2, asymmetricQuantizeInputs, 0)
+    pass
 
 def AddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    BatchMatMulOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs)
+    pass
 
 def BatchMatMulOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return BatchMatMulOptionsEnd(builder)
+    pass

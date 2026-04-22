@@ -19,10 +19,10 @@ class StablehloSortOptions(object):
     @classmethod
     def GetRootAsStablehloSortOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloSortOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloSortOptions
     def Init(self, buf, pos):
@@ -30,51 +30,42 @@ class StablehloSortOptions(object):
 
     # StablehloSortOptions
     def Dimension(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloSortOptions
     def IsStable(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # StablehloSortOptions
     def ComparatorSubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def StablehloSortOptionsStart(builder):
-    builder.StartObject(3)
+    pass
 
 def Start(builder):
-    StablehloSortOptionsStart(builder)
+    pass
 
 def StablehloSortOptionsAddDimension(builder, dimension):
-    builder.PrependInt64Slot(0, dimension, 0)
+    pass
 
 def AddDimension(builder, dimension):
-    StablehloSortOptionsAddDimension(builder, dimension)
+    pass
 
 def StablehloSortOptionsAddIsStable(builder, isStable):
-    builder.PrependBoolSlot(1, isStable, 0)
+    pass
 
 def AddIsStable(builder, isStable):
-    StablehloSortOptionsAddIsStable(builder, isStable)
+    pass
 
 def StablehloSortOptionsAddComparatorSubgraphIndex(builder, comparatorSubgraphIndex):
-    builder.PrependInt32Slot(2, comparatorSubgraphIndex, 0)
+    pass
 
 def AddComparatorSubgraphIndex(builder, comparatorSubgraphIndex):
-    StablehloSortOptionsAddComparatorSubgraphIndex(builder, comparatorSubgraphIndex)
+    pass
 
 def StablehloSortOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloSortOptionsEnd(builder)
+    pass

@@ -19,10 +19,10 @@ class TransposeConvOptions(object):
     @classmethod
     def GetRootAsTransposeConvOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def TransposeConvOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # TransposeConvOptions
     def Init(self, buf, pos):
@@ -58,49 +58,46 @@ class TransposeConvOptions(object):
 
     # TransposeConvOptions
     def QuantizedBiasType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def TransposeConvOptionsStart(builder):
-    builder.StartObject(5)
+    pass
 
 def Start(builder):
-    TransposeConvOptionsStart(builder)
+    pass
 
 def TransposeConvOptionsAddPadding(builder, padding):
-    builder.PrependInt8Slot(0, padding, 0)
+    pass
 
 def AddPadding(builder, padding):
-    TransposeConvOptionsAddPadding(builder, padding)
+    pass
 
 def TransposeConvOptionsAddStrideW(builder, strideW):
-    builder.PrependInt32Slot(1, strideW, 0)
+    pass
 
 def AddStrideW(builder, strideW):
-    TransposeConvOptionsAddStrideW(builder, strideW)
+    pass
 
 def TransposeConvOptionsAddStrideH(builder, strideH):
-    builder.PrependInt32Slot(2, strideH, 0)
+    pass
 
 def AddStrideH(builder, strideH):
-    TransposeConvOptionsAddStrideH(builder, strideH)
+    pass
 
 def TransposeConvOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(3, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    TransposeConvOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def TransposeConvOptionsAddQuantizedBiasType(builder, quantizedBiasType):
-    builder.PrependInt8Slot(4, quantizedBiasType, 0)
+    pass
 
 def AddQuantizedBiasType(builder, quantizedBiasType):
-    TransposeConvOptionsAddQuantizedBiasType(builder, quantizedBiasType)
+    pass
 
 def TransposeConvOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return TransposeConvOptionsEnd(builder)
+    pass

@@ -19,10 +19,10 @@ class StablehloConvolutionOptions(object):
     @classmethod
     def GetRootAsStablehloConvolutionOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloConvolutionOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloConvolutionOptions
     def Init(self, buf, pos):
@@ -30,30 +30,19 @@ class StablehloConvolutionOptions(object):
 
     # StablehloConvolutionOptions
     def WindowStrides(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def WindowStridesAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def WindowStridesLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def WindowStridesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # StablehloConvolutionOptions
     def Padding(self, j):
@@ -65,432 +54,324 @@ class StablehloConvolutionOptions(object):
 
     # StablehloConvolutionOptions
     def PaddingAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def PaddingLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def PaddingIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # StablehloConvolutionOptions
     def LhsDilation(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def LhsDilationAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def LhsDilationLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def LhsDilationIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
     # StablehloConvolutionOptions
     def RhsDilation(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def RhsDilationAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def RhsDilationLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def RhsDilationIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        return o == 0
+        pass
 
     # StablehloConvolutionOptions
     def WindowReversal(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.BoolFlags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 1))
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def WindowReversalAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.BoolFlags, o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def WindowReversalLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def WindowReversalIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        return o == 0
+        pass
 
     # StablehloConvolutionOptions
     def InputBatchDimension(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def InputFeatureDimension(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(16))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def InputSpatialDimensions(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def InputSpatialDimensionsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def InputSpatialDimensionsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def InputSpatialDimensionsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
-        return o == 0
+        pass
 
     # StablehloConvolutionOptions
     def KernelInputFeatureDimension(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(20))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def KernelOutputFeatureDimension(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(22))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def KernelSpatialDimensions(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(24))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def KernelSpatialDimensionsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(24))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def KernelSpatialDimensionsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(24))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def KernelSpatialDimensionsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(24))
-        return o == 0
+        pass
 
     # StablehloConvolutionOptions
     def OutputBatchDimension(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(26))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def OutputFeatureDimension(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(28))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def OutputSpatialDimensions(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(30))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def OutputSpatialDimensionsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(30))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def OutputSpatialDimensionsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(30))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def OutputSpatialDimensionsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(30))
-        return o == 0
+        pass
 
     # StablehloConvolutionOptions
     def FeatureGroupCount(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(32))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def BatchGroupCount(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(34))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def PrecisionConfig(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(36))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Uint32Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 4))
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def PrecisionConfigAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(36))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Uint32Flags, o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def PrecisionConfigLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(36))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloConvolutionOptions
     def PrecisionConfigIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(36))
-        return o == 0
+        pass
 
 def StablehloConvolutionOptionsStart(builder):
-    builder.StartObject(17)
+    pass
 
 def Start(builder):
-    StablehloConvolutionOptionsStart(builder)
+    pass
 
 def StablehloConvolutionOptionsAddWindowStrides(builder, windowStrides):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(windowStrides), 0)
+    pass
 
 def AddWindowStrides(builder, windowStrides):
-    StablehloConvolutionOptionsAddWindowStrides(builder, windowStrides)
+    pass
 
 def StablehloConvolutionOptionsStartWindowStridesVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartWindowStridesVector(builder, numElems):
-    return StablehloConvolutionOptionsStartWindowStridesVector(builder, numElems)
+    pass
 
 def StablehloConvolutionOptionsAddPadding(builder, padding):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(padding), 0)
+    pass
 
 def AddPadding(builder, padding):
-    StablehloConvolutionOptionsAddPadding(builder, padding)
+    pass
 
 def StablehloConvolutionOptionsStartPaddingVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartPaddingVector(builder, numElems):
-    return StablehloConvolutionOptionsStartPaddingVector(builder, numElems)
+    pass
 
 def StablehloConvolutionOptionsAddLhsDilation(builder, lhsDilation):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(lhsDilation), 0)
+    pass
 
 def AddLhsDilation(builder, lhsDilation):
-    StablehloConvolutionOptionsAddLhsDilation(builder, lhsDilation)
+    pass
 
 def StablehloConvolutionOptionsStartLhsDilationVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartLhsDilationVector(builder, numElems):
-    return StablehloConvolutionOptionsStartLhsDilationVector(builder, numElems)
+    pass
 
 def StablehloConvolutionOptionsAddRhsDilation(builder, rhsDilation):
-    builder.PrependUOffsetTRelativeSlot(3, flatbuffers.number_types.UOffsetTFlags.py_type(rhsDilation), 0)
+    pass
 
 def AddRhsDilation(builder, rhsDilation):
-    StablehloConvolutionOptionsAddRhsDilation(builder, rhsDilation)
+    pass
 
 def StablehloConvolutionOptionsStartRhsDilationVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartRhsDilationVector(builder, numElems):
-    return StablehloConvolutionOptionsStartRhsDilationVector(builder, numElems)
+    pass
 
 def StablehloConvolutionOptionsAddWindowReversal(builder, windowReversal):
-    builder.PrependUOffsetTRelativeSlot(4, flatbuffers.number_types.UOffsetTFlags.py_type(windowReversal), 0)
+    pass
 
 def AddWindowReversal(builder, windowReversal):
-    StablehloConvolutionOptionsAddWindowReversal(builder, windowReversal)
+    pass
 
 def StablehloConvolutionOptionsStartWindowReversalVector(builder, numElems):
-    return builder.StartVector(1, numElems, 1)
+    pass
 
 def StartWindowReversalVector(builder, numElems):
-    return StablehloConvolutionOptionsStartWindowReversalVector(builder, numElems)
+    pass
 
 def StablehloConvolutionOptionsAddInputBatchDimension(builder, inputBatchDimension):
-    builder.PrependInt64Slot(5, inputBatchDimension, 0)
+    pass
 
 def AddInputBatchDimension(builder, inputBatchDimension):
-    StablehloConvolutionOptionsAddInputBatchDimension(builder, inputBatchDimension)
+    pass
 
 def StablehloConvolutionOptionsAddInputFeatureDimension(builder, inputFeatureDimension):
-    builder.PrependInt64Slot(6, inputFeatureDimension, 0)
+    pass
 
 def AddInputFeatureDimension(builder, inputFeatureDimension):
-    StablehloConvolutionOptionsAddInputFeatureDimension(builder, inputFeatureDimension)
+    pass
 
 def StablehloConvolutionOptionsAddInputSpatialDimensions(builder, inputSpatialDimensions):
-    builder.PrependUOffsetTRelativeSlot(7, flatbuffers.number_types.UOffsetTFlags.py_type(inputSpatialDimensions), 0)
+    pass
 
 def AddInputSpatialDimensions(builder, inputSpatialDimensions):
-    StablehloConvolutionOptionsAddInputSpatialDimensions(builder, inputSpatialDimensions)
+    pass
 
 def StablehloConvolutionOptionsStartInputSpatialDimensionsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartInputSpatialDimensionsVector(builder, numElems):
-    return StablehloConvolutionOptionsStartInputSpatialDimensionsVector(builder, numElems)
+    pass
 
 def StablehloConvolutionOptionsAddKernelInputFeatureDimension(builder, kernelInputFeatureDimension):
-    builder.PrependInt64Slot(8, kernelInputFeatureDimension, 0)
+    pass
 
 def AddKernelInputFeatureDimension(builder, kernelInputFeatureDimension):
-    StablehloConvolutionOptionsAddKernelInputFeatureDimension(builder, kernelInputFeatureDimension)
+    pass
 
 def StablehloConvolutionOptionsAddKernelOutputFeatureDimension(builder, kernelOutputFeatureDimension):
-    builder.PrependInt64Slot(9, kernelOutputFeatureDimension, 0)
+    pass
 
 def AddKernelOutputFeatureDimension(builder, kernelOutputFeatureDimension):
-    StablehloConvolutionOptionsAddKernelOutputFeatureDimension(builder, kernelOutputFeatureDimension)
+    pass
 
 def StablehloConvolutionOptionsAddKernelSpatialDimensions(builder, kernelSpatialDimensions):
-    builder.PrependUOffsetTRelativeSlot(10, flatbuffers.number_types.UOffsetTFlags.py_type(kernelSpatialDimensions), 0)
+    pass
 
 def AddKernelSpatialDimensions(builder, kernelSpatialDimensions):
-    StablehloConvolutionOptionsAddKernelSpatialDimensions(builder, kernelSpatialDimensions)
+    pass
 
 def StablehloConvolutionOptionsStartKernelSpatialDimensionsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartKernelSpatialDimensionsVector(builder, numElems):
-    return StablehloConvolutionOptionsStartKernelSpatialDimensionsVector(builder, numElems)
+    pass
 
 def StablehloConvolutionOptionsAddOutputBatchDimension(builder, outputBatchDimension):
-    builder.PrependInt64Slot(11, outputBatchDimension, 0)
+    pass
 
 def AddOutputBatchDimension(builder, outputBatchDimension):
-    StablehloConvolutionOptionsAddOutputBatchDimension(builder, outputBatchDimension)
+    pass
 
 def StablehloConvolutionOptionsAddOutputFeatureDimension(builder, outputFeatureDimension):
-    builder.PrependInt64Slot(12, outputFeatureDimension, 0)
+    pass
 
 def AddOutputFeatureDimension(builder, outputFeatureDimension):
-    StablehloConvolutionOptionsAddOutputFeatureDimension(builder, outputFeatureDimension)
+    pass
 
 def StablehloConvolutionOptionsAddOutputSpatialDimensions(builder, outputSpatialDimensions):
-    builder.PrependUOffsetTRelativeSlot(13, flatbuffers.number_types.UOffsetTFlags.py_type(outputSpatialDimensions), 0)
+    pass
 
 def AddOutputSpatialDimensions(builder, outputSpatialDimensions):
-    StablehloConvolutionOptionsAddOutputSpatialDimensions(builder, outputSpatialDimensions)
+    pass
 
 def StablehloConvolutionOptionsStartOutputSpatialDimensionsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartOutputSpatialDimensionsVector(builder, numElems):
-    return StablehloConvolutionOptionsStartOutputSpatialDimensionsVector(builder, numElems)
+    pass
 
 def StablehloConvolutionOptionsAddFeatureGroupCount(builder, featureGroupCount):
-    builder.PrependInt64Slot(14, featureGroupCount, 0)
+    pass
 
 def AddFeatureGroupCount(builder, featureGroupCount):
-    StablehloConvolutionOptionsAddFeatureGroupCount(builder, featureGroupCount)
+    pass
 
 def StablehloConvolutionOptionsAddBatchGroupCount(builder, batchGroupCount):
-    builder.PrependInt64Slot(15, batchGroupCount, 0)
+    pass
 
 def AddBatchGroupCount(builder, batchGroupCount):
-    StablehloConvolutionOptionsAddBatchGroupCount(builder, batchGroupCount)
+    pass
 
 def StablehloConvolutionOptionsAddPrecisionConfig(builder, precisionConfig):
-    builder.PrependUOffsetTRelativeSlot(16, flatbuffers.number_types.UOffsetTFlags.py_type(precisionConfig), 0)
+    pass
 
 def AddPrecisionConfig(builder, precisionConfig):
-    StablehloConvolutionOptionsAddPrecisionConfig(builder, precisionConfig)
+    pass
 
 def StablehloConvolutionOptionsStartPrecisionConfigVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartPrecisionConfigVector(builder, numElems):
-    return StablehloConvolutionOptionsStartPrecisionConfigVector(builder, numElems)
+    pass
 
 def StablehloConvolutionOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloConvolutionOptionsEnd(builder)
+    pass

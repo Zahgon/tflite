@@ -19,10 +19,10 @@ class SoftmaxOptions(object):
     @classmethod
     def GetRootAsSoftmaxOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def SoftmaxOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # SoftmaxOptions
     def Init(self, buf, pos):
@@ -30,25 +30,22 @@ class SoftmaxOptions(object):
 
     # SoftmaxOptions
     def Beta(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Float32Flags, o + self._tab.Pos)
-        return 0.0
+        pass
 
 def SoftmaxOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    SoftmaxOptionsStart(builder)
+    pass
 
 def SoftmaxOptionsAddBeta(builder, beta):
-    builder.PrependFloat32Slot(0, beta, 0.0)
+    pass
 
 def AddBeta(builder, beta):
-    SoftmaxOptionsAddBeta(builder, beta)
+    pass
 
 def SoftmaxOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return SoftmaxOptionsEnd(builder)
+    pass

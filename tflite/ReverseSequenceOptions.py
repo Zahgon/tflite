@@ -19,10 +19,10 @@ class ReverseSequenceOptions(object):
     @classmethod
     def GetRootAsReverseSequenceOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def ReverseSequenceOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # ReverseSequenceOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class ReverseSequenceOptions(object):
 
     # ReverseSequenceOptions
     def SeqDim(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # ReverseSequenceOptions
     def BatchDim(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def ReverseSequenceOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    ReverseSequenceOptionsStart(builder)
+    pass
 
 def ReverseSequenceOptionsAddSeqDim(builder, seqDim):
-    builder.PrependInt32Slot(0, seqDim, 0)
+    pass
 
 def AddSeqDim(builder, seqDim):
-    ReverseSequenceOptionsAddSeqDim(builder, seqDim)
+    pass
 
 def ReverseSequenceOptionsAddBatchDim(builder, batchDim):
-    builder.PrependInt32Slot(1, batchDim, 0)
+    pass
 
 def AddBatchDim(builder, batchDim):
-    ReverseSequenceOptionsAddBatchDim(builder, batchDim)
+    pass
 
 def ReverseSequenceOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ReverseSequenceOptionsEnd(builder)
+    pass

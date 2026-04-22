@@ -19,23 +19,23 @@ class TopKV2Options(object):
     @classmethod
     def GetRootAsTopKV2Options(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def TopKV2OptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # TopKV2Options
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def TopKV2OptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    TopKV2OptionsStart(builder)
+    pass
 
 def TopKV2OptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return TopKV2OptionsEnd(builder)
+    pass

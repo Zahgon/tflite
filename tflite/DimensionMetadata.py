@@ -19,10 +19,10 @@ class DimensionMetadata(object):
     @classmethod
     def GetRootAsDimensionMetadata(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def DimensionMetadataBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # DimensionMetadata
     def Init(self, buf, pos):
@@ -30,96 +30,72 @@ class DimensionMetadata(object):
 
     # DimensionMetadata
     def Format(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # DimensionMetadata
     def DenseSize(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # DimensionMetadata
     def ArraySegmentsType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Uint8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # DimensionMetadata
     def ArraySegments(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            from flatbuffers.table import Table
-            obj = Table(bytearray(), 0)
-            self._tab.Union(obj, o)
-            return obj
-        return None
+        pass
 
     # DimensionMetadata
     def ArrayIndicesType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Uint8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # DimensionMetadata
     def ArrayIndices(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            from flatbuffers.table import Table
-            obj = Table(bytearray(), 0)
-            self._tab.Union(obj, o)
-            return obj
-        return None
+        pass
 
 def DimensionMetadataStart(builder):
-    builder.StartObject(6)
+    pass
 
 def Start(builder):
-    DimensionMetadataStart(builder)
+    pass
 
 def DimensionMetadataAddFormat(builder, format):
-    builder.PrependInt8Slot(0, format, 0)
+    pass
 
 def AddFormat(builder, format):
-    DimensionMetadataAddFormat(builder, format)
+    pass
 
 def DimensionMetadataAddDenseSize(builder, denseSize):
-    builder.PrependInt32Slot(1, denseSize, 0)
+    pass
 
 def AddDenseSize(builder, denseSize):
-    DimensionMetadataAddDenseSize(builder, denseSize)
+    pass
 
 def DimensionMetadataAddArraySegmentsType(builder, arraySegmentsType):
-    builder.PrependUint8Slot(2, arraySegmentsType, 0)
+    pass
 
 def AddArraySegmentsType(builder, arraySegmentsType):
-    DimensionMetadataAddArraySegmentsType(builder, arraySegmentsType)
+    pass
 
 def DimensionMetadataAddArraySegments(builder, arraySegments):
-    builder.PrependUOffsetTRelativeSlot(3, flatbuffers.number_types.UOffsetTFlags.py_type(arraySegments), 0)
+    pass
 
 def AddArraySegments(builder, arraySegments):
-    DimensionMetadataAddArraySegments(builder, arraySegments)
+    pass
 
 def DimensionMetadataAddArrayIndicesType(builder, arrayIndicesType):
-    builder.PrependUint8Slot(4, arrayIndicesType, 0)
+    pass
 
 def AddArrayIndicesType(builder, arrayIndicesType):
-    DimensionMetadataAddArrayIndicesType(builder, arrayIndicesType)
+    pass
 
 def DimensionMetadataAddArrayIndices(builder, arrayIndices):
-    builder.PrependUOffsetTRelativeSlot(5, flatbuffers.number_types.UOffsetTFlags.py_type(arrayIndices), 0)
+    pass
 
 def AddArrayIndices(builder, arrayIndices):
-    DimensionMetadataAddArrayIndices(builder, arrayIndices)
+    pass
 
 def DimensionMetadataEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return DimensionMetadataEnd(builder)
+    pass

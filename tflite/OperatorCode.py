@@ -19,10 +19,10 @@ class OperatorCode(object):
     @classmethod
     def GetRootAsOperatorCode(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def OperatorCodeBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # OperatorCode
     def Init(self, buf, pos):
@@ -37,10 +37,7 @@ class OperatorCode(object):
 
     # OperatorCode
     def CustomCode(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.String(o + self._tab.Pos)
-        return None
+        pass
 
     # OperatorCode
     def Version(self):
@@ -61,37 +58,37 @@ class OperatorCode(object):
             return o
 
 def OperatorCodeStart(builder):
-    builder.StartObject(4)
+    pass
 
 def Start(builder):
-    OperatorCodeStart(builder)
+    pass
 
 def OperatorCodeAddDeprecatedBuiltinCode(builder, deprecatedBuiltinCode):
-    builder.PrependInt8Slot(0, deprecatedBuiltinCode, 0)
+    pass
 
 def AddDeprecatedBuiltinCode(builder, deprecatedBuiltinCode):
-    OperatorCodeAddDeprecatedBuiltinCode(builder, deprecatedBuiltinCode)
+    pass
 
 def OperatorCodeAddCustomCode(builder, customCode):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(customCode), 0)
+    pass
 
 def AddCustomCode(builder, customCode):
-    OperatorCodeAddCustomCode(builder, customCode)
+    pass
 
 def OperatorCodeAddVersion(builder, version):
-    builder.PrependInt32Slot(2, version, 1)
+    pass
 
 def AddVersion(builder, version):
-    OperatorCodeAddVersion(builder, version)
+    pass
 
 def OperatorCodeAddBuiltinCode(builder, builtinCode):
-    builder.PrependInt32Slot(3, builtinCode, 0)
+    pass
 
 def AddBuiltinCode(builder, builtinCode):
-    OperatorCodeAddBuiltinCode(builder, builtinCode)
+    pass
 
 def OperatorCodeEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return OperatorCodeEnd(builder)
+    pass

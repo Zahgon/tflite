@@ -19,10 +19,10 @@ class StridedSliceOptions(object):
     @classmethod
     def GetRootAsStridedSliceOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StridedSliceOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StridedSliceOptions
     def Init(self, buf, pos):
@@ -30,38 +30,23 @@ class StridedSliceOptions(object):
 
     # StridedSliceOptions
     def BeginMask(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StridedSliceOptions
     def EndMask(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StridedSliceOptions
     def EllipsisMask(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StridedSliceOptions
     def NewAxisMask(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StridedSliceOptions
     def ShrinkAxisMask(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StridedSliceOptions
     def Offset(self):
@@ -71,49 +56,49 @@ class StridedSliceOptions(object):
         return False
 
 def StridedSliceOptionsStart(builder):
-    builder.StartObject(6)
+    pass
 
 def Start(builder):
-    StridedSliceOptionsStart(builder)
+    pass
 
 def StridedSliceOptionsAddBeginMask(builder, beginMask):
-    builder.PrependInt32Slot(0, beginMask, 0)
+    pass
 
 def AddBeginMask(builder, beginMask):
-    StridedSliceOptionsAddBeginMask(builder, beginMask)
+    pass
 
 def StridedSliceOptionsAddEndMask(builder, endMask):
-    builder.PrependInt32Slot(1, endMask, 0)
+    pass
 
 def AddEndMask(builder, endMask):
-    StridedSliceOptionsAddEndMask(builder, endMask)
+    pass
 
 def StridedSliceOptionsAddEllipsisMask(builder, ellipsisMask):
-    builder.PrependInt32Slot(2, ellipsisMask, 0)
+    pass
 
 def AddEllipsisMask(builder, ellipsisMask):
-    StridedSliceOptionsAddEllipsisMask(builder, ellipsisMask)
+    pass
 
 def StridedSliceOptionsAddNewAxisMask(builder, newAxisMask):
-    builder.PrependInt32Slot(3, newAxisMask, 0)
+    pass
 
 def AddNewAxisMask(builder, newAxisMask):
-    StridedSliceOptionsAddNewAxisMask(builder, newAxisMask)
+    pass
 
 def StridedSliceOptionsAddShrinkAxisMask(builder, shrinkAxisMask):
-    builder.PrependInt32Slot(4, shrinkAxisMask, 0)
+    pass
 
 def AddShrinkAxisMask(builder, shrinkAxisMask):
-    StridedSliceOptionsAddShrinkAxisMask(builder, shrinkAxisMask)
+    pass
 
 def StridedSliceOptionsAddOffset(builder, offset):
-    builder.PrependBoolSlot(5, offset, 0)
+    pass
 
 def AddOffset(builder, offset):
-    StridedSliceOptionsAddOffset(builder, offset)
+    pass
 
 def StridedSliceOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StridedSliceOptionsEnd(builder)
+    pass

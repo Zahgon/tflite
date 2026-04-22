@@ -19,10 +19,10 @@ class LSHProjectionOptions(object):
     @classmethod
     def GetRootAsLSHProjectionOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def LSHProjectionOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # LSHProjectionOptions
     def Init(self, buf, pos):
@@ -36,19 +36,19 @@ class LSHProjectionOptions(object):
         return 0
 
 def LSHProjectionOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    LSHProjectionOptionsStart(builder)
+    pass
 
 def LSHProjectionOptionsAddType(builder, type):
-    builder.PrependInt8Slot(0, type, 0)
+    pass
 
 def AddType(builder, type):
-    LSHProjectionOptionsAddType(builder, type)
+    pass
 
 def LSHProjectionOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return LSHProjectionOptionsEnd(builder)
+    pass

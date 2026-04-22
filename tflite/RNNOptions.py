@@ -19,10 +19,10 @@ class RNNOptions(object):
     @classmethod
     def GetRootAsRNNOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def RNNOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # RNNOptions
     def Init(self, buf, pos):
@@ -37,31 +37,28 @@ class RNNOptions(object):
 
     # RNNOptions
     def AsymmetricQuantizeInputs(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def RNNOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    RNNOptionsStart(builder)
+    pass
 
 def RNNOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(0, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    RNNOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def RNNOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    builder.PrependBoolSlot(1, asymmetricQuantizeInputs, 0)
+    pass
 
 def AddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    RNNOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs)
+    pass
 
 def RNNOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return RNNOptionsEnd(builder)
+    pass

@@ -19,23 +19,23 @@ class StablehloShiftLeftOptions(object):
     @classmethod
     def GetRootAsStablehloShiftLeftOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloShiftLeftOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloShiftLeftOptions
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def StablehloShiftLeftOptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    StablehloShiftLeftOptionsStart(builder)
+    pass
 
 def StablehloShiftLeftOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloShiftLeftOptionsEnd(builder)
+    pass

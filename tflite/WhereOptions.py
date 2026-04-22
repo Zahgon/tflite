@@ -19,23 +19,23 @@ class WhereOptions(object):
     @classmethod
     def GetRootAsWhereOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def WhereOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # WhereOptions
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def WhereOptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    WhereOptionsStart(builder)
+    pass
 
 def WhereOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return WhereOptionsEnd(builder)
+    pass

@@ -19,10 +19,10 @@ class CustomQuantization(object):
     @classmethod
     def GetRootAsCustomQuantization(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def CustomQuantizationBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # CustomQuantization
     def Init(self, buf, pos):
@@ -30,51 +30,40 @@ class CustomQuantization(object):
 
     # CustomQuantization
     def Custom(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Uint8Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 1))
-        return 0
+        pass
 
     # CustomQuantization
     def CustomAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Uint8Flags, o)
-        return 0
+        pass
 
     # CustomQuantization
     def CustomLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # CustomQuantization
     def CustomIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
 def CustomQuantizationStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    CustomQuantizationStart(builder)
+    pass
 
 def CustomQuantizationAddCustom(builder, custom):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(custom), 0)
+    pass
 
 def AddCustom(builder, custom):
-    CustomQuantizationAddCustom(builder, custom)
+    pass
 
 def CustomQuantizationStartCustomVector(builder, numElems):
-    return builder.StartVector(1, numElems, 1)
+    pass
 
 def StartCustomVector(builder, numElems):
-    return CustomQuantizationStartCustomVector(builder, numElems)
+    pass
 
 def CustomQuantizationEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return CustomQuantizationEnd(builder)
+    pass

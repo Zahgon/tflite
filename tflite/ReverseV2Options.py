@@ -19,23 +19,23 @@ class ReverseV2Options(object):
     @classmethod
     def GetRootAsReverseV2Options(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def ReverseV2OptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # ReverseV2Options
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def ReverseV2OptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    ReverseV2OptionsStart(builder)
+    pass
 
 def ReverseV2OptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ReverseV2OptionsEnd(builder)
+    pass

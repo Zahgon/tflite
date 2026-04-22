@@ -19,10 +19,10 @@ class StablehloRngBitGeneratorOptions(object):
     @classmethod
     def GetRootAsStablehloRngBitGeneratorOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloRngBitGeneratorOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloRngBitGeneratorOptions
     def Init(self, buf, pos):
@@ -30,25 +30,22 @@ class StablehloRngBitGeneratorOptions(object):
 
     # StablehloRngBitGeneratorOptions
     def Algorithm(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def StablehloRngBitGeneratorOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    StablehloRngBitGeneratorOptionsStart(builder)
+    pass
 
 def StablehloRngBitGeneratorOptionsAddAlgorithm(builder, algorithm):
-    builder.PrependInt8Slot(0, algorithm, 0)
+    pass
 
 def AddAlgorithm(builder, algorithm):
-    StablehloRngBitGeneratorOptionsAddAlgorithm(builder, algorithm)
+    pass
 
 def StablehloRngBitGeneratorOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloRngBitGeneratorOptionsEnd(builder)
+    pass

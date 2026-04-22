@@ -19,23 +19,23 @@ class GreaterOptions(object):
     @classmethod
     def GetRootAsGreaterOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def GreaterOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # GreaterOptions
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def GreaterOptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    GreaterOptionsStart(builder)
+    pass
 
 def GreaterOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return GreaterOptionsEnd(builder)
+    pass

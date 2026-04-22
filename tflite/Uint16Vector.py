@@ -19,10 +19,10 @@ class Uint16Vector(object):
     @classmethod
     def GetRootAsUint16Vector(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def Uint16VectorBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # Uint16Vector
     def Init(self, buf, pos):
@@ -30,51 +30,40 @@ class Uint16Vector(object):
 
     # Uint16Vector
     def Values(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Uint16Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 2))
-        return 0
+        pass
 
     # Uint16Vector
     def ValuesAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Uint16Flags, o)
-        return 0
+        pass
 
     # Uint16Vector
     def ValuesLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # Uint16Vector
     def ValuesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
 def Uint16VectorStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    Uint16VectorStart(builder)
+    pass
 
 def Uint16VectorAddValues(builder, values):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(values), 0)
+    pass
 
 def AddValues(builder, values):
-    Uint16VectorAddValues(builder, values)
+    pass
 
 def Uint16VectorStartValuesVector(builder, numElems):
-    return builder.StartVector(2, numElems, 2)
+    pass
 
 def StartValuesVector(builder, numElems):
-    return Uint16VectorStartValuesVector(builder, numElems)
+    pass
 
 def Uint16VectorEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return Uint16VectorEnd(builder)
+    pass

@@ -19,23 +19,23 @@ class LogicalOrOptions(object):
     @classmethod
     def GetRootAsLogicalOrOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def LogicalOrOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # LogicalOrOptions
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def LogicalOrOptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    LogicalOrOptionsStart(builder)
+    pass
 
 def LogicalOrOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return LogicalOrOptionsEnd(builder)
+    pass

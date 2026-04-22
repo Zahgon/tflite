@@ -19,10 +19,10 @@ class Conv3DOptions(object):
     @classmethod
     def GetRootAsConv3DOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def Conv3DOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # Conv3DOptions
     def Init(self, buf, pos):
@@ -37,10 +37,7 @@ class Conv3DOptions(object):
 
     # Conv3DOptions
     def StrideD(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # Conv3DOptions
     def StrideW(self):
@@ -65,10 +62,7 @@ class Conv3DOptions(object):
 
     # Conv3DOptions
     def DilationDFactor(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 1
+        pass
 
     # Conv3DOptions
     def DilationWFactor(self):
@@ -85,61 +79,61 @@ class Conv3DOptions(object):
         return 1
 
 def Conv3DOptionsStart(builder):
-    builder.StartObject(8)
+    pass
 
 def Start(builder):
-    Conv3DOptionsStart(builder)
+    pass
 
 def Conv3DOptionsAddPadding(builder, padding):
-    builder.PrependInt8Slot(0, padding, 0)
+    pass
 
 def AddPadding(builder, padding):
-    Conv3DOptionsAddPadding(builder, padding)
+    pass
 
 def Conv3DOptionsAddStrideD(builder, strideD):
-    builder.PrependInt32Slot(1, strideD, 0)
+    pass
 
 def AddStrideD(builder, strideD):
-    Conv3DOptionsAddStrideD(builder, strideD)
+    pass
 
 def Conv3DOptionsAddStrideW(builder, strideW):
-    builder.PrependInt32Slot(2, strideW, 0)
+    pass
 
 def AddStrideW(builder, strideW):
-    Conv3DOptionsAddStrideW(builder, strideW)
+    pass
 
 def Conv3DOptionsAddStrideH(builder, strideH):
-    builder.PrependInt32Slot(3, strideH, 0)
+    pass
 
 def AddStrideH(builder, strideH):
-    Conv3DOptionsAddStrideH(builder, strideH)
+    pass
 
 def Conv3DOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(4, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    Conv3DOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def Conv3DOptionsAddDilationDFactor(builder, dilationDFactor):
-    builder.PrependInt32Slot(5, dilationDFactor, 1)
+    pass
 
 def AddDilationDFactor(builder, dilationDFactor):
-    Conv3DOptionsAddDilationDFactor(builder, dilationDFactor)
+    pass
 
 def Conv3DOptionsAddDilationWFactor(builder, dilationWFactor):
-    builder.PrependInt32Slot(6, dilationWFactor, 1)
+    pass
 
 def AddDilationWFactor(builder, dilationWFactor):
-    Conv3DOptionsAddDilationWFactor(builder, dilationWFactor)
+    pass
 
 def Conv3DOptionsAddDilationHFactor(builder, dilationHFactor):
-    builder.PrependInt32Slot(7, dilationHFactor, 1)
+    pass
 
 def AddDilationHFactor(builder, dilationHFactor):
-    Conv3DOptionsAddDilationHFactor(builder, dilationHFactor)
+    pass
 
 def Conv3DOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return Conv3DOptionsEnd(builder)
+    pass

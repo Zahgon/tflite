@@ -19,10 +19,10 @@ class StablehloBroadcastInDimOptions(object):
     @classmethod
     def GetRootAsStablehloBroadcastInDimOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloBroadcastInDimOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloBroadcastInDimOptions
     def Init(self, buf, pos):
@@ -30,51 +30,40 @@ class StablehloBroadcastInDimOptions(object):
 
     # StablehloBroadcastInDimOptions
     def BroadcastDimensions(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloBroadcastInDimOptions
     def BroadcastDimensionsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloBroadcastInDimOptions
     def BroadcastDimensionsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloBroadcastInDimOptions
     def BroadcastDimensionsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
 def StablehloBroadcastInDimOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    StablehloBroadcastInDimOptionsStart(builder)
+    pass
 
 def StablehloBroadcastInDimOptionsAddBroadcastDimensions(builder, broadcastDimensions):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(broadcastDimensions), 0)
+    pass
 
 def AddBroadcastDimensions(builder, broadcastDimensions):
-    StablehloBroadcastInDimOptionsAddBroadcastDimensions(builder, broadcastDimensions)
+    pass
 
 def StablehloBroadcastInDimOptionsStartBroadcastDimensionsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartBroadcastDimensionsVector(builder, numElems):
-    return StablehloBroadcastInDimOptionsStartBroadcastDimensionsVector(builder, numElems)
+    pass
 
 def StablehloBroadcastInDimOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloBroadcastInDimOptionsEnd(builder)
+    pass

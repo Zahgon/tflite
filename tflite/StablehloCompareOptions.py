@@ -19,10 +19,10 @@ class StablehloCompareOptions(object):
     @classmethod
     def GetRootAsStablehloCompareOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloCompareOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloCompareOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class StablehloCompareOptions(object):
 
     # StablehloCompareOptions
     def ComparisonDirection(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Uint32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloCompareOptions
     def CompareType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Uint32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def StablehloCompareOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    StablehloCompareOptionsStart(builder)
+    pass
 
 def StablehloCompareOptionsAddComparisonDirection(builder, comparisonDirection):
-    builder.PrependUint32Slot(0, comparisonDirection, 0)
+    pass
 
 def AddComparisonDirection(builder, comparisonDirection):
-    StablehloCompareOptionsAddComparisonDirection(builder, comparisonDirection)
+    pass
 
 def StablehloCompareOptionsAddCompareType(builder, compareType):
-    builder.PrependUint32Slot(1, compareType, 0)
+    pass
 
 def AddCompareType(builder, compareType):
-    StablehloCompareOptionsAddCompareType(builder, compareType)
+    pass
 
 def StablehloCompareOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloCompareOptionsEnd(builder)
+    pass

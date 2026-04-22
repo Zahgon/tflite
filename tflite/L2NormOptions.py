@@ -19,10 +19,10 @@ class L2NormOptions(object):
     @classmethod
     def GetRootAsL2NormOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def L2NormOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # L2NormOptions
     def Init(self, buf, pos):
@@ -36,19 +36,19 @@ class L2NormOptions(object):
         return 0
 
 def L2NormOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    L2NormOptionsStart(builder)
+    pass
 
 def L2NormOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(0, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    L2NormOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def L2NormOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return L2NormOptionsEnd(builder)
+    pass

@@ -19,10 +19,10 @@ class LocalResponseNormalizationOptions(object):
     @classmethod
     def GetRootAsLocalResponseNormalizationOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def LocalResponseNormalizationOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # LocalResponseNormalizationOptions
     def Init(self, buf, pos):
@@ -30,64 +30,52 @@ class LocalResponseNormalizationOptions(object):
 
     # LocalResponseNormalizationOptions
     def Radius(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # LocalResponseNormalizationOptions
     def Bias(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Float32Flags, o + self._tab.Pos)
-        return 0.0
+        pass
 
     # LocalResponseNormalizationOptions
     def Alpha(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Float32Flags, o + self._tab.Pos)
-        return 0.0
+        pass
 
     # LocalResponseNormalizationOptions
     def Beta(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Float32Flags, o + self._tab.Pos)
-        return 0.0
+        pass
 
 def LocalResponseNormalizationOptionsStart(builder):
-    builder.StartObject(4)
+    pass
 
 def Start(builder):
-    LocalResponseNormalizationOptionsStart(builder)
+    pass
 
 def LocalResponseNormalizationOptionsAddRadius(builder, radius):
-    builder.PrependInt32Slot(0, radius, 0)
+    pass
 
 def AddRadius(builder, radius):
-    LocalResponseNormalizationOptionsAddRadius(builder, radius)
+    pass
 
 def LocalResponseNormalizationOptionsAddBias(builder, bias):
-    builder.PrependFloat32Slot(1, bias, 0.0)
+    pass
 
 def AddBias(builder, bias):
-    LocalResponseNormalizationOptionsAddBias(builder, bias)
+    pass
 
 def LocalResponseNormalizationOptionsAddAlpha(builder, alpha):
-    builder.PrependFloat32Slot(2, alpha, 0.0)
+    pass
 
 def AddAlpha(builder, alpha):
-    LocalResponseNormalizationOptionsAddAlpha(builder, alpha)
+    pass
 
 def LocalResponseNormalizationOptionsAddBeta(builder, beta):
-    builder.PrependFloat32Slot(3, beta, 0.0)
+    pass
 
 def AddBeta(builder, beta):
-    LocalResponseNormalizationOptionsAddBeta(builder, beta)
+    pass
 
 def LocalResponseNormalizationOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return LocalResponseNormalizationOptionsEnd(builder)
+    pass

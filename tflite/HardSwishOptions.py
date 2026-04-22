@@ -19,23 +19,23 @@ class HardSwishOptions(object):
     @classmethod
     def GetRootAsHardSwishOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def HardSwishOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # HardSwishOptions
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def HardSwishOptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    HardSwishOptionsStart(builder)
+    pass
 
 def HardSwishOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return HardSwishOptionsEnd(builder)
+    pass

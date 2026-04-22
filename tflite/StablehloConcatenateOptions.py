@@ -19,10 +19,10 @@ class StablehloConcatenateOptions(object):
     @classmethod
     def GetRootAsStablehloConcatenateOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloConcatenateOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloConcatenateOptions
     def Init(self, buf, pos):
@@ -30,25 +30,22 @@ class StablehloConcatenateOptions(object):
 
     # StablehloConcatenateOptions
     def Dimension(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def StablehloConcatenateOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    StablehloConcatenateOptionsStart(builder)
+    pass
 
 def StablehloConcatenateOptionsAddDimension(builder, dimension):
-    builder.PrependInt64Slot(0, dimension, 0)
+    pass
 
 def AddDimension(builder, dimension):
-    StablehloConcatenateOptionsAddDimension(builder, dimension)
+    pass
 
 def StablehloConcatenateOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloConcatenateOptionsEnd(builder)
+    pass

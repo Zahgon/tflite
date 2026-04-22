@@ -19,10 +19,10 @@ class SpaceToDepthOptions(object):
     @classmethod
     def GetRootAsSpaceToDepthOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def SpaceToDepthOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # SpaceToDepthOptions
     def Init(self, buf, pos):
@@ -30,25 +30,22 @@ class SpaceToDepthOptions(object):
 
     # SpaceToDepthOptions
     def BlockSize(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def SpaceToDepthOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    SpaceToDepthOptionsStart(builder)
+    pass
 
 def SpaceToDepthOptionsAddBlockSize(builder, blockSize):
-    builder.PrependInt32Slot(0, blockSize, 0)
+    pass
 
 def AddBlockSize(builder, blockSize):
-    SpaceToDepthOptionsAddBlockSize(builder, blockSize)
+    pass
 
 def SpaceToDepthOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return SpaceToDepthOptionsEnd(builder)
+    pass

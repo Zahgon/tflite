@@ -19,10 +19,10 @@ class FullyConnectedOptions(object):
     @classmethod
     def GetRootAsFullyConnectedOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def FullyConnectedOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # FullyConnectedOptions
     def Init(self, buf, pos):
@@ -37,70 +37,58 @@ class FullyConnectedOptions(object):
 
     # FullyConnectedOptions
     def WeightsFormat(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # FullyConnectedOptions
     def KeepNumDims(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # FullyConnectedOptions
     def AsymmetricQuantizeInputs(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # FullyConnectedOptions
     def QuantizedBiasType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def FullyConnectedOptionsStart(builder):
-    builder.StartObject(5)
+    pass
 
 def Start(builder):
-    FullyConnectedOptionsStart(builder)
+    pass
 
 def FullyConnectedOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(0, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    FullyConnectedOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def FullyConnectedOptionsAddWeightsFormat(builder, weightsFormat):
-    builder.PrependInt8Slot(1, weightsFormat, 0)
+    pass
 
 def AddWeightsFormat(builder, weightsFormat):
-    FullyConnectedOptionsAddWeightsFormat(builder, weightsFormat)
+    pass
 
 def FullyConnectedOptionsAddKeepNumDims(builder, keepNumDims):
-    builder.PrependBoolSlot(2, keepNumDims, 0)
+    pass
 
 def AddKeepNumDims(builder, keepNumDims):
-    FullyConnectedOptionsAddKeepNumDims(builder, keepNumDims)
+    pass
 
 def FullyConnectedOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    builder.PrependBoolSlot(3, asymmetricQuantizeInputs, 0)
+    pass
 
 def AddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    FullyConnectedOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs)
+    pass
 
 def FullyConnectedOptionsAddQuantizedBiasType(builder, quantizedBiasType):
-    builder.PrependInt8Slot(4, quantizedBiasType, 0)
+    pass
 
 def AddQuantizedBiasType(builder, quantizedBiasType):
-    FullyConnectedOptionsAddQuantizedBiasType(builder, quantizedBiasType)
+    pass
 
 def FullyConnectedOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return FullyConnectedOptionsEnd(builder)
+    pass

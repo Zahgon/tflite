@@ -19,10 +19,10 @@ class BidirectionalSequenceRNNOptions(object):
     @classmethod
     def GetRootAsBidirectionalSequenceRNNOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def BidirectionalSequenceRNNOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # BidirectionalSequenceRNNOptions
     def Init(self, buf, pos):
@@ -30,10 +30,7 @@ class BidirectionalSequenceRNNOptions(object):
 
     # BidirectionalSequenceRNNOptions
     def TimeMajor(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # BidirectionalSequenceRNNOptions
     def FusedActivationFunction(self):
@@ -44,50 +41,44 @@ class BidirectionalSequenceRNNOptions(object):
 
     # BidirectionalSequenceRNNOptions
     def MergeOutputs(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # BidirectionalSequenceRNNOptions
     def AsymmetricQuantizeInputs(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def BidirectionalSequenceRNNOptionsStart(builder):
-    builder.StartObject(4)
+    pass
 
 def Start(builder):
-    BidirectionalSequenceRNNOptionsStart(builder)
+    pass
 
 def BidirectionalSequenceRNNOptionsAddTimeMajor(builder, timeMajor):
-    builder.PrependBoolSlot(0, timeMajor, 0)
+    pass
 
 def AddTimeMajor(builder, timeMajor):
-    BidirectionalSequenceRNNOptionsAddTimeMajor(builder, timeMajor)
+    pass
 
 def BidirectionalSequenceRNNOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(1, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    BidirectionalSequenceRNNOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def BidirectionalSequenceRNNOptionsAddMergeOutputs(builder, mergeOutputs):
-    builder.PrependBoolSlot(2, mergeOutputs, 0)
+    pass
 
 def AddMergeOutputs(builder, mergeOutputs):
-    BidirectionalSequenceRNNOptionsAddMergeOutputs(builder, mergeOutputs)
+    pass
 
 def BidirectionalSequenceRNNOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    builder.PrependBoolSlot(3, asymmetricQuantizeInputs, 0)
+    pass
 
 def AddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    BidirectionalSequenceRNNOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs)
+    pass
 
 def BidirectionalSequenceRNNOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return BidirectionalSequenceRNNOptionsEnd(builder)
+    pass

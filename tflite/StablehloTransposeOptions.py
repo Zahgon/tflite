@@ -19,10 +19,10 @@ class StablehloTransposeOptions(object):
     @classmethod
     def GetRootAsStablehloTransposeOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloTransposeOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloTransposeOptions
     def Init(self, buf, pos):
@@ -30,51 +30,40 @@ class StablehloTransposeOptions(object):
 
     # StablehloTransposeOptions
     def Permutation(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloTransposeOptions
     def PermutationAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloTransposeOptions
     def PermutationLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloTransposeOptions
     def PermutationIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
 def StablehloTransposeOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    StablehloTransposeOptionsStart(builder)
+    pass
 
 def StablehloTransposeOptionsAddPermutation(builder, permutation):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(permutation), 0)
+    pass
 
 def AddPermutation(builder, permutation):
-    StablehloTransposeOptionsAddPermutation(builder, permutation)
+    pass
 
 def StablehloTransposeOptionsStartPermutationVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartPermutationVector(builder, numElems):
-    return StablehloTransposeOptionsStartPermutationVector(builder, numElems)
+    pass
 
 def StablehloTransposeOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloTransposeOptionsEnd(builder)
+    pass

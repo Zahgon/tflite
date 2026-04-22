@@ -19,10 +19,10 @@ class StablehloPadOptions(object):
     @classmethod
     def GetRootAsStablehloPadOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloPadOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloPadOptions
     def Init(self, buf, pos):
@@ -30,129 +30,96 @@ class StablehloPadOptions(object):
 
     # StablehloPadOptions
     def EdgePaddingLow(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloPadOptions
     def EdgePaddingLowAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloPadOptions
     def EdgePaddingLowLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloPadOptions
     def EdgePaddingLowIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # StablehloPadOptions
     def EdgePaddingHigh(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloPadOptions
     def EdgePaddingHighAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloPadOptions
     def EdgePaddingHighLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloPadOptions
     def EdgePaddingHighIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # StablehloPadOptions
     def InteriorPadding(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloPadOptions
     def InteriorPaddingAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloPadOptions
     def InteriorPaddingLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloPadOptions
     def InteriorPaddingIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
 def StablehloPadOptionsStart(builder):
-    builder.StartObject(3)
+    pass
 
 def Start(builder):
-    StablehloPadOptionsStart(builder)
+    pass
 
 def StablehloPadOptionsAddEdgePaddingLow(builder, edgePaddingLow):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(edgePaddingLow), 0)
+    pass
 
 def AddEdgePaddingLow(builder, edgePaddingLow):
-    StablehloPadOptionsAddEdgePaddingLow(builder, edgePaddingLow)
+    pass
 
 def StablehloPadOptionsStartEdgePaddingLowVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartEdgePaddingLowVector(builder, numElems):
-    return StablehloPadOptionsStartEdgePaddingLowVector(builder, numElems)
+    pass
 
 def StablehloPadOptionsAddEdgePaddingHigh(builder, edgePaddingHigh):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(edgePaddingHigh), 0)
+    pass
 
 def AddEdgePaddingHigh(builder, edgePaddingHigh):
-    StablehloPadOptionsAddEdgePaddingHigh(builder, edgePaddingHigh)
+    pass
 
 def StablehloPadOptionsStartEdgePaddingHighVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartEdgePaddingHighVector(builder, numElems):
-    return StablehloPadOptionsStartEdgePaddingHighVector(builder, numElems)
+    pass
 
 def StablehloPadOptionsAddInteriorPadding(builder, interiorPadding):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(interiorPadding), 0)
+    pass
 
 def AddInteriorPadding(builder, interiorPadding):
-    StablehloPadOptionsAddInteriorPadding(builder, interiorPadding)
+    pass
 
 def StablehloPadOptionsStartInteriorPaddingVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartInteriorPaddingVector(builder, numElems):
-    return StablehloPadOptionsStartInteriorPaddingVector(builder, numElems)
+    pass
 
 def StablehloPadOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloPadOptionsEnd(builder)
+    pass

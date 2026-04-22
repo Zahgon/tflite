@@ -19,10 +19,10 @@ class GatherOptions(object):
     @classmethod
     def GetRootAsGatherOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def GatherOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # GatherOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class GatherOptions(object):
 
     # GatherOptions
     def Axis(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # GatherOptions
     def BatchDims(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def GatherOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    GatherOptionsStart(builder)
+    pass
 
 def GatherOptionsAddAxis(builder, axis):
-    builder.PrependInt32Slot(0, axis, 0)
+    pass
 
 def AddAxis(builder, axis):
-    GatherOptionsAddAxis(builder, axis)
+    pass
 
 def GatherOptionsAddBatchDims(builder, batchDims):
-    builder.PrependInt32Slot(1, batchDims, 0)
+    pass
 
 def AddBatchDims(builder, batchDims):
-    GatherOptionsAddBatchDims(builder, batchDims)
+    pass
 
 def GatherOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return GatherOptionsEnd(builder)
+    pass

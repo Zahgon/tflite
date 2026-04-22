@@ -19,23 +19,23 @@ class UnsortedSegmentProdOptions(object):
     @classmethod
     def GetRootAsUnsortedSegmentProdOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def UnsortedSegmentProdOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # UnsortedSegmentProdOptions
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def UnsortedSegmentProdOptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    UnsortedSegmentProdOptionsStart(builder)
+    pass
 
 def UnsortedSegmentProdOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return UnsortedSegmentProdOptionsEnd(builder)
+    pass

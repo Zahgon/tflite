@@ -19,10 +19,10 @@ class VarHandleOptions(object):
     @classmethod
     def GetRootAsVarHandleOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def VarHandleOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # VarHandleOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class VarHandleOptions(object):
 
     # VarHandleOptions
     def Container(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.String(o + self._tab.Pos)
-        return None
+        pass
 
     # VarHandleOptions
     def SharedName(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.String(o + self._tab.Pos)
-        return None
+        pass
 
 def VarHandleOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    VarHandleOptionsStart(builder)
+    pass
 
 def VarHandleOptionsAddContainer(builder, container):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(container), 0)
+    pass
 
 def AddContainer(builder, container):
-    VarHandleOptionsAddContainer(builder, container)
+    pass
 
 def VarHandleOptionsAddSharedName(builder, sharedName):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(sharedName), 0)
+    pass
 
 def AddSharedName(builder, sharedName):
-    VarHandleOptionsAddSharedName(builder, sharedName)
+    pass
 
 def VarHandleOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return VarHandleOptionsEnd(builder)
+    pass

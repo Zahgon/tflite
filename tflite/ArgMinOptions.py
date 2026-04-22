@@ -19,10 +19,10 @@ class ArgMinOptions(object):
     @classmethod
     def GetRootAsArgMinOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def ArgMinOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # ArgMinOptions
     def Init(self, buf, pos):
@@ -30,25 +30,22 @@ class ArgMinOptions(object):
 
     # ArgMinOptions
     def OutputType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def ArgMinOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    ArgMinOptionsStart(builder)
+    pass
 
 def ArgMinOptionsAddOutputType(builder, outputType):
-    builder.PrependInt8Slot(0, outputType, 0)
+    pass
 
 def AddOutputType(builder, outputType):
-    ArgMinOptionsAddOutputType(builder, outputType)
+    pass
 
 def ArgMinOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ArgMinOptionsEnd(builder)
+    pass

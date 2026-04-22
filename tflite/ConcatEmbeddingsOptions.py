@@ -19,10 +19,10 @@ class ConcatEmbeddingsOptions(object):
     @classmethod
     def GetRootAsConcatEmbeddingsOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def ConcatEmbeddingsOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # ConcatEmbeddingsOptions
     def Init(self, buf, pos):
@@ -30,103 +30,78 @@ class ConcatEmbeddingsOptions(object):
 
     # ConcatEmbeddingsOptions
     def NumChannels(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # ConcatEmbeddingsOptions
     def NumColumnsPerChannel(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 4))
-        return 0
+        pass
 
     # ConcatEmbeddingsOptions
     def NumColumnsPerChannelAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int32Flags, o)
-        return 0
+        pass
 
     # ConcatEmbeddingsOptions
     def NumColumnsPerChannelLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # ConcatEmbeddingsOptions
     def NumColumnsPerChannelIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # ConcatEmbeddingsOptions
     def EmbeddingDimPerChannel(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 4))
-        return 0
+        pass
 
     # ConcatEmbeddingsOptions
     def EmbeddingDimPerChannelAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int32Flags, o)
-        return 0
+        pass
 
     # ConcatEmbeddingsOptions
     def EmbeddingDimPerChannelLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # ConcatEmbeddingsOptions
     def EmbeddingDimPerChannelIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
 def ConcatEmbeddingsOptionsStart(builder):
-    builder.StartObject(3)
+    pass
 
 def Start(builder):
-    ConcatEmbeddingsOptionsStart(builder)
+    pass
 
 def ConcatEmbeddingsOptionsAddNumChannels(builder, numChannels):
-    builder.PrependInt32Slot(0, numChannels, 0)
+    pass
 
 def AddNumChannels(builder, numChannels):
-    ConcatEmbeddingsOptionsAddNumChannels(builder, numChannels)
+    pass
 
 def ConcatEmbeddingsOptionsAddNumColumnsPerChannel(builder, numColumnsPerChannel):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(numColumnsPerChannel), 0)
+    pass
 
 def AddNumColumnsPerChannel(builder, numColumnsPerChannel):
-    ConcatEmbeddingsOptionsAddNumColumnsPerChannel(builder, numColumnsPerChannel)
+    pass
 
 def ConcatEmbeddingsOptionsStartNumColumnsPerChannelVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartNumColumnsPerChannelVector(builder, numElems):
-    return ConcatEmbeddingsOptionsStartNumColumnsPerChannelVector(builder, numElems)
+    pass
 
 def ConcatEmbeddingsOptionsAddEmbeddingDimPerChannel(builder, embeddingDimPerChannel):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(embeddingDimPerChannel), 0)
+    pass
 
 def AddEmbeddingDimPerChannel(builder, embeddingDimPerChannel):
-    ConcatEmbeddingsOptionsAddEmbeddingDimPerChannel(builder, embeddingDimPerChannel)
+    pass
 
 def ConcatEmbeddingsOptionsStartEmbeddingDimPerChannelVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartEmbeddingDimPerChannelVector(builder, numElems):
-    return ConcatEmbeddingsOptionsStartEmbeddingDimPerChannelVector(builder, numElems)
+    pass
 
 def ConcatEmbeddingsOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ConcatEmbeddingsOptionsEnd(builder)
+    pass

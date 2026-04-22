@@ -19,10 +19,10 @@ class SequenceRNNOptions(object):
     @classmethod
     def GetRootAsSequenceRNNOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def SequenceRNNOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # SequenceRNNOptions
     def Init(self, buf, pos):
@@ -30,10 +30,7 @@ class SequenceRNNOptions(object):
 
     # SequenceRNNOptions
     def TimeMajor(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # SequenceRNNOptions
     def FusedActivationFunction(self):
@@ -44,37 +41,34 @@ class SequenceRNNOptions(object):
 
     # SequenceRNNOptions
     def AsymmetricQuantizeInputs(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def SequenceRNNOptionsStart(builder):
-    builder.StartObject(3)
+    pass
 
 def Start(builder):
-    SequenceRNNOptionsStart(builder)
+    pass
 
 def SequenceRNNOptionsAddTimeMajor(builder, timeMajor):
-    builder.PrependBoolSlot(0, timeMajor, 0)
+    pass
 
 def AddTimeMajor(builder, timeMajor):
-    SequenceRNNOptionsAddTimeMajor(builder, timeMajor)
+    pass
 
 def SequenceRNNOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(1, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    SequenceRNNOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def SequenceRNNOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    builder.PrependBoolSlot(2, asymmetricQuantizeInputs, 0)
+    pass
 
 def AddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    SequenceRNNOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs)
+    pass
 
 def SequenceRNNOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return SequenceRNNOptionsEnd(builder)
+    pass

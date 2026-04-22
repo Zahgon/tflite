@@ -19,10 +19,10 @@ class SparseToDenseOptions(object):
     @classmethod
     def GetRootAsSparseToDenseOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def SparseToDenseOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # SparseToDenseOptions
     def Init(self, buf, pos):
@@ -30,25 +30,22 @@ class SparseToDenseOptions(object):
 
     # SparseToDenseOptions
     def ValidateIndices(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def SparseToDenseOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    SparseToDenseOptionsStart(builder)
+    pass
 
 def SparseToDenseOptionsAddValidateIndices(builder, validateIndices):
-    builder.PrependBoolSlot(0, validateIndices, 0)
+    pass
 
 def AddValidateIndices(builder, validateIndices):
-    SparseToDenseOptionsAddValidateIndices(builder, validateIndices)
+    pass
 
 def SparseToDenseOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return SparseToDenseOptionsEnd(builder)
+    pass

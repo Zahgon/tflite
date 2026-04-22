@@ -19,10 +19,10 @@ class SkipGramOptions(object):
     @classmethod
     def GetRootAsSkipGramOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def SkipGramOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # SkipGramOptions
     def Init(self, buf, pos):
@@ -30,51 +30,42 @@ class SkipGramOptions(object):
 
     # SkipGramOptions
     def NgramSize(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # SkipGramOptions
     def MaxSkipSize(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # SkipGramOptions
     def IncludeAllNgrams(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def SkipGramOptionsStart(builder):
-    builder.StartObject(3)
+    pass
 
 def Start(builder):
-    SkipGramOptionsStart(builder)
+    pass
 
 def SkipGramOptionsAddNgramSize(builder, ngramSize):
-    builder.PrependInt32Slot(0, ngramSize, 0)
+    pass
 
 def AddNgramSize(builder, ngramSize):
-    SkipGramOptionsAddNgramSize(builder, ngramSize)
+    pass
 
 def SkipGramOptionsAddMaxSkipSize(builder, maxSkipSize):
-    builder.PrependInt32Slot(1, maxSkipSize, 0)
+    pass
 
 def AddMaxSkipSize(builder, maxSkipSize):
-    SkipGramOptionsAddMaxSkipSize(builder, maxSkipSize)
+    pass
 
 def SkipGramOptionsAddIncludeAllNgrams(builder, includeAllNgrams):
-    builder.PrependBoolSlot(2, includeAllNgrams, 0)
+    pass
 
 def AddIncludeAllNgrams(builder, includeAllNgrams):
-    SkipGramOptionsAddIncludeAllNgrams(builder, includeAllNgrams)
+    pass
 
 def SkipGramOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return SkipGramOptionsEnd(builder)
+    pass

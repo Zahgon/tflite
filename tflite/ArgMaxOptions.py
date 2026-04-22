@@ -19,10 +19,10 @@ class ArgMaxOptions(object):
     @classmethod
     def GetRootAsArgMaxOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def ArgMaxOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # ArgMaxOptions
     def Init(self, buf, pos):
@@ -30,25 +30,22 @@ class ArgMaxOptions(object):
 
     # ArgMaxOptions
     def OutputType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def ArgMaxOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    ArgMaxOptionsStart(builder)
+    pass
 
 def ArgMaxOptionsAddOutputType(builder, outputType):
-    builder.PrependInt8Slot(0, outputType, 0)
+    pass
 
 def AddOutputType(builder, outputType):
-    ArgMaxOptionsAddOutputType(builder, outputType)
+    pass
 
 def ArgMaxOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ArgMaxOptionsEnd(builder)
+    pass

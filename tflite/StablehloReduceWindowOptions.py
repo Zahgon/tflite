@@ -19,10 +19,10 @@ class StablehloReduceWindowOptions(object):
     @classmethod
     def GetRootAsStablehloReduceWindowOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloReduceWindowOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloReduceWindowOptions
     def Init(self, buf, pos):
@@ -30,111 +30,67 @@ class StablehloReduceWindowOptions(object):
 
     # StablehloReduceWindowOptions
     def WindowDimensions(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def WindowDimensionsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def WindowDimensionsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def WindowDimensionsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # StablehloReduceWindowOptions
     def WindowStrides(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def WindowStridesAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def WindowStridesLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def WindowStridesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # StablehloReduceWindowOptions
     def BaseDilations(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def BaseDilationsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def BaseDilationsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def BaseDilationsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
     # StablehloReduceWindowOptions
     def WindowDilations(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def WindowDilationsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def WindowDilationsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def WindowDilationsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        return o == 0
+        pass
 
     # StablehloReduceWindowOptions
     def Padding(self, j):
@@ -146,104 +102,94 @@ class StablehloReduceWindowOptions(object):
 
     # StablehloReduceWindowOptions
     def PaddingAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def PaddingLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloReduceWindowOptions
     def PaddingIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        return o == 0
+        pass
 
     # StablehloReduceWindowOptions
     def BodySubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def StablehloReduceWindowOptionsStart(builder):
-    builder.StartObject(6)
+    pass
 
 def Start(builder):
-    StablehloReduceWindowOptionsStart(builder)
+    pass
 
 def StablehloReduceWindowOptionsAddWindowDimensions(builder, windowDimensions):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(windowDimensions), 0)
+    pass
 
 def AddWindowDimensions(builder, windowDimensions):
-    StablehloReduceWindowOptionsAddWindowDimensions(builder, windowDimensions)
+    pass
 
 def StablehloReduceWindowOptionsStartWindowDimensionsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartWindowDimensionsVector(builder, numElems):
-    return StablehloReduceWindowOptionsStartWindowDimensionsVector(builder, numElems)
+    pass
 
 def StablehloReduceWindowOptionsAddWindowStrides(builder, windowStrides):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(windowStrides), 0)
+    pass
 
 def AddWindowStrides(builder, windowStrides):
-    StablehloReduceWindowOptionsAddWindowStrides(builder, windowStrides)
+    pass
 
 def StablehloReduceWindowOptionsStartWindowStridesVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartWindowStridesVector(builder, numElems):
-    return StablehloReduceWindowOptionsStartWindowStridesVector(builder, numElems)
+    pass
 
 def StablehloReduceWindowOptionsAddBaseDilations(builder, baseDilations):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(baseDilations), 0)
+    pass
 
 def AddBaseDilations(builder, baseDilations):
-    StablehloReduceWindowOptionsAddBaseDilations(builder, baseDilations)
+    pass
 
 def StablehloReduceWindowOptionsStartBaseDilationsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartBaseDilationsVector(builder, numElems):
-    return StablehloReduceWindowOptionsStartBaseDilationsVector(builder, numElems)
+    pass
 
 def StablehloReduceWindowOptionsAddWindowDilations(builder, windowDilations):
-    builder.PrependUOffsetTRelativeSlot(3, flatbuffers.number_types.UOffsetTFlags.py_type(windowDilations), 0)
+    pass
 
 def AddWindowDilations(builder, windowDilations):
-    StablehloReduceWindowOptionsAddWindowDilations(builder, windowDilations)
+    pass
 
 def StablehloReduceWindowOptionsStartWindowDilationsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartWindowDilationsVector(builder, numElems):
-    return StablehloReduceWindowOptionsStartWindowDilationsVector(builder, numElems)
+    pass
 
 def StablehloReduceWindowOptionsAddPadding(builder, padding):
-    builder.PrependUOffsetTRelativeSlot(4, flatbuffers.number_types.UOffsetTFlags.py_type(padding), 0)
+    pass
 
 def AddPadding(builder, padding):
-    StablehloReduceWindowOptionsAddPadding(builder, padding)
+    pass
 
 def StablehloReduceWindowOptionsStartPaddingVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartPaddingVector(builder, numElems):
-    return StablehloReduceWindowOptionsStartPaddingVector(builder, numElems)
+    pass
 
 def StablehloReduceWindowOptionsAddBodySubgraphIndex(builder, bodySubgraphIndex):
-    builder.PrependInt32Slot(5, bodySubgraphIndex, 0)
+    pass
 
 def AddBodySubgraphIndex(builder, bodySubgraphIndex):
-    StablehloReduceWindowOptionsAddBodySubgraphIndex(builder, bodySubgraphIndex)
+    pass
 
 def StablehloReduceWindowOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloReduceWindowOptionsEnd(builder)
+    pass

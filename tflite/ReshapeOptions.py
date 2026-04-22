@@ -19,10 +19,10 @@ class ReshapeOptions(object):
     @classmethod
     def GetRootAsReshapeOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def ReshapeOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # ReshapeOptions
     def Init(self, buf, pos):
@@ -30,51 +30,40 @@ class ReshapeOptions(object):
 
     # ReshapeOptions
     def NewShape(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 4))
-        return 0
+        pass
 
     # ReshapeOptions
     def NewShapeAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int32Flags, o)
-        return 0
+        pass
 
     # ReshapeOptions
     def NewShapeLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # ReshapeOptions
     def NewShapeIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
 def ReshapeOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    ReshapeOptionsStart(builder)
+    pass
 
 def ReshapeOptionsAddNewShape(builder, newShape):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(newShape), 0)
+    pass
 
 def AddNewShape(builder, newShape):
-    ReshapeOptionsAddNewShape(builder, newShape)
+    pass
 
 def ReshapeOptionsStartNewShapeVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartNewShapeVector(builder, numElems):
-    return ReshapeOptionsStartNewShapeVector(builder, numElems)
+    pass
 
 def ReshapeOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ReshapeOptionsEnd(builder)
+    pass

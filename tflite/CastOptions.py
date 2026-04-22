@@ -19,10 +19,10 @@ class CastOptions(object):
     @classmethod
     def GetRootAsCastOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def CastOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # CastOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class CastOptions(object):
 
     # CastOptions
     def InDataType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # CastOptions
     def OutDataType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def CastOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    CastOptionsStart(builder)
+    pass
 
 def CastOptionsAddInDataType(builder, inDataType):
-    builder.PrependInt8Slot(0, inDataType, 0)
+    pass
 
 def AddInDataType(builder, inDataType):
-    CastOptionsAddInDataType(builder, inDataType)
+    pass
 
 def CastOptionsAddOutDataType(builder, outDataType):
-    builder.PrependInt8Slot(1, outDataType, 0)
+    pass
 
 def AddOutDataType(builder, outDataType):
-    CastOptionsAddOutDataType(builder, outDataType)
+    pass
 
 def CastOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return CastOptionsEnd(builder)
+    pass

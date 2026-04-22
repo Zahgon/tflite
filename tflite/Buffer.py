@@ -19,10 +19,10 @@ class Buffer(object):
     @classmethod
     def GetRootAsBuffer(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def BufferBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # Buffer
     def Init(self, buf, pos):
@@ -52,8 +52,7 @@ class Buffer(object):
 
     # Buffer
     def DataIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # Buffer
     def Offset(self):
@@ -64,43 +63,40 @@ class Buffer(object):
 
     # Buffer
     def Size(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Uint64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def BufferStart(builder):
-    builder.StartObject(3)
+    pass
 
 def Start(builder):
-    BufferStart(builder)
+    pass
 
 def BufferAddData(builder, data):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(data), 0)
+    pass
 
 def AddData(builder, data):
-    BufferAddData(builder, data)
+    pass
 
 def BufferStartDataVector(builder, numElems):
-    return builder.StartVector(1, numElems, 1)
+    pass
 
 def StartDataVector(builder, numElems):
-    return BufferStartDataVector(builder, numElems)
+    pass
 
 def BufferAddOffset(builder, offset):
-    builder.PrependUint64Slot(1, offset, 0)
+    pass
 
 def AddOffset(builder, offset):
-    BufferAddOffset(builder, offset)
+    pass
 
 def BufferAddSize(builder, size):
-    builder.PrependUint64Slot(2, size, 0)
+    pass
 
 def AddSize(builder, size):
-    BufferAddSize(builder, size)
+    pass
 
 def BufferEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return BufferEnd(builder)
+    pass

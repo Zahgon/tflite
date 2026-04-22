@@ -19,10 +19,10 @@ class QuantizationParameters(object):
     @classmethod
     def GetRootAsQuantizationParameters(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def QuantizationParametersBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # QuantizationParameters
     def Init(self, buf, pos):
@@ -45,15 +45,11 @@ class QuantizationParameters(object):
 
     # QuantizationParameters
     def MinLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # QuantizationParameters
     def MinIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # QuantizationParameters
     def Max(self, j):
@@ -72,15 +68,11 @@ class QuantizationParameters(object):
 
     # QuantizationParameters
     def MaxLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # QuantizationParameters
     def MaxIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # QuantizationParameters
     def Scale(self, j):
@@ -99,15 +91,11 @@ class QuantizationParameters(object):
 
     # QuantizationParameters
     def ScaleLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # QuantizationParameters
     def ScaleIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
     # QuantizationParameters
     def ZeroPoint(self, j):
@@ -126,114 +114,98 @@ class QuantizationParameters(object):
 
     # QuantizationParameters
     def ZeroPointLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # QuantizationParameters
     def ZeroPointIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        return o == 0
+        pass
 
     # QuantizationParameters
     def DetailsType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Uint8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # QuantizationParameters
     def Details(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            from flatbuffers.table import Table
-            obj = Table(bytearray(), 0)
-            self._tab.Union(obj, o)
-            return obj
-        return None
+        pass
 
     # QuantizationParameters
     def QuantizedDimension(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(16))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def QuantizationParametersStart(builder):
-    builder.StartObject(7)
+    pass
 
 def Start(builder):
-    QuantizationParametersStart(builder)
+    pass
 
 def QuantizationParametersAddMin(builder, min):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(min), 0)
+    pass
 
 def AddMin(builder, min):
-    QuantizationParametersAddMin(builder, min)
+    pass
 
 def QuantizationParametersStartMinVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartMinVector(builder, numElems):
-    return QuantizationParametersStartMinVector(builder, numElems)
+    pass
 
 def QuantizationParametersAddMax(builder, max):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(max), 0)
+    pass
 
 def AddMax(builder, max):
-    QuantizationParametersAddMax(builder, max)
+    pass
 
 def QuantizationParametersStartMaxVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartMaxVector(builder, numElems):
-    return QuantizationParametersStartMaxVector(builder, numElems)
+    pass
 
 def QuantizationParametersAddScale(builder, scale):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(scale), 0)
+    pass
 
 def AddScale(builder, scale):
-    QuantizationParametersAddScale(builder, scale)
+    pass
 
 def QuantizationParametersStartScaleVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartScaleVector(builder, numElems):
-    return QuantizationParametersStartScaleVector(builder, numElems)
+    pass
 
 def QuantizationParametersAddZeroPoint(builder, zeroPoint):
-    builder.PrependUOffsetTRelativeSlot(3, flatbuffers.number_types.UOffsetTFlags.py_type(zeroPoint), 0)
+    pass
 
 def AddZeroPoint(builder, zeroPoint):
-    QuantizationParametersAddZeroPoint(builder, zeroPoint)
+    pass
 
 def QuantizationParametersStartZeroPointVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartZeroPointVector(builder, numElems):
-    return QuantizationParametersStartZeroPointVector(builder, numElems)
+    pass
 
 def QuantizationParametersAddDetailsType(builder, detailsType):
-    builder.PrependUint8Slot(4, detailsType, 0)
+    pass
 
 def AddDetailsType(builder, detailsType):
-    QuantizationParametersAddDetailsType(builder, detailsType)
+    pass
 
 def QuantizationParametersAddDetails(builder, details):
-    builder.PrependUOffsetTRelativeSlot(5, flatbuffers.number_types.UOffsetTFlags.py_type(details), 0)
+    pass
 
 def AddDetails(builder, details):
-    QuantizationParametersAddDetails(builder, details)
+    pass
 
 def QuantizationParametersAddQuantizedDimension(builder, quantizedDimension):
-    builder.PrependInt32Slot(6, quantizedDimension, 0)
+    pass
 
 def AddQuantizedDimension(builder, quantizedDimension):
-    QuantizationParametersAddQuantizedDimension(builder, quantizedDimension)
+    pass
 
 def QuantizationParametersEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return QuantizationParametersEnd(builder)
+    pass

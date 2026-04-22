@@ -22,7 +22,7 @@ class Model(object):
         return cls.GetRootAs(buf, offset)
     @classmethod
     def ModelBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # Model
     def Init(self, buf, pos):
@@ -57,8 +57,7 @@ class Model(object):
 
     # Model
     def OperatorCodesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # Model
     def Subgraphs(self, j):
@@ -82,8 +81,7 @@ class Model(object):
 
     # Model
     def SubgraphsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
     # Model
     def Description(self):
@@ -114,35 +112,23 @@ class Model(object):
 
     # Model
     def BuffersIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        return o == 0
+        pass
 
     # Model
     def MetadataBuffer(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 4))
-        return 0
+        pass
 
     # Model
     def MetadataBufferAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int32Flags, o)
-        return 0
+        pass
 
     # Model
     def MetadataBufferLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # Model
     def MetadataBufferIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        return o == 0
+        pass
 
     # Model
     def Metadata(self, j):
@@ -159,133 +145,116 @@ class Model(object):
 
     # Model
     def MetadataLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(16))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # Model
     def MetadataIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(16))
-        return o == 0
+        pass
 
     # Model
     def SignatureDefs(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
-        if o != 0:
-            x = self._tab.Vector(o)
-            x += flatbuffers.number_types.UOffsetTFlags.py_type(j) * 4
-            x = self._tab.Indirect(x)
-            from tflite.SignatureDef import SignatureDef
-            obj = SignatureDef()
-            obj.Init(self._tab.Bytes, x)
-            return obj
-        return None
+        pass
 
     # Model
     def SignatureDefsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # Model
     def SignatureDefsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
-        return o == 0
+        pass
 
 def ModelStart(builder):
-    builder.StartObject(8)
+    pass
 
 def Start(builder):
-    ModelStart(builder)
+    pass
 
 def ModelAddVersion(builder, version):
-    builder.PrependUint32Slot(0, version, 0)
+    pass
 
 def AddVersion(builder, version):
-    ModelAddVersion(builder, version)
+    pass
 
 def ModelAddOperatorCodes(builder, operatorCodes):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(operatorCodes), 0)
+    pass
 
 def AddOperatorCodes(builder, operatorCodes):
-    ModelAddOperatorCodes(builder, operatorCodes)
+    pass
 
 def ModelStartOperatorCodesVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartOperatorCodesVector(builder, numElems):
-    return ModelStartOperatorCodesVector(builder, numElems)
+    pass
 
 def ModelAddSubgraphs(builder, subgraphs):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(subgraphs), 0)
+    pass
 
 def AddSubgraphs(builder, subgraphs):
-    ModelAddSubgraphs(builder, subgraphs)
+    pass
 
 def ModelStartSubgraphsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartSubgraphsVector(builder, numElems):
-    return ModelStartSubgraphsVector(builder, numElems)
+    pass
 
 def ModelAddDescription(builder, description):
-    builder.PrependUOffsetTRelativeSlot(3, flatbuffers.number_types.UOffsetTFlags.py_type(description), 0)
+    pass
 
 def AddDescription(builder, description):
-    ModelAddDescription(builder, description)
+    pass
 
 def ModelAddBuffers(builder, buffers):
-    builder.PrependUOffsetTRelativeSlot(4, flatbuffers.number_types.UOffsetTFlags.py_type(buffers), 0)
+    pass
 
 def AddBuffers(builder, buffers):
-    ModelAddBuffers(builder, buffers)
+    pass
 
 def ModelStartBuffersVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartBuffersVector(builder, numElems):
-    return ModelStartBuffersVector(builder, numElems)
+    pass
 
 def ModelAddMetadataBuffer(builder, metadataBuffer):
-    builder.PrependUOffsetTRelativeSlot(5, flatbuffers.number_types.UOffsetTFlags.py_type(metadataBuffer), 0)
+    pass
 
 def AddMetadataBuffer(builder, metadataBuffer):
-    ModelAddMetadataBuffer(builder, metadataBuffer)
+    pass
 
 def ModelStartMetadataBufferVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartMetadataBufferVector(builder, numElems):
-    return ModelStartMetadataBufferVector(builder, numElems)
+    pass
 
 def ModelAddMetadata(builder, metadata):
-    builder.PrependUOffsetTRelativeSlot(6, flatbuffers.number_types.UOffsetTFlags.py_type(metadata), 0)
+    pass
 
 def AddMetadata(builder, metadata):
-    ModelAddMetadata(builder, metadata)
+    pass
 
 def ModelStartMetadataVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartMetadataVector(builder, numElems):
-    return ModelStartMetadataVector(builder, numElems)
+    pass
 
 def ModelAddSignatureDefs(builder, signatureDefs):
-    builder.PrependUOffsetTRelativeSlot(7, flatbuffers.number_types.UOffsetTFlags.py_type(signatureDefs), 0)
+    pass
 
 def AddSignatureDefs(builder, signatureDefs):
-    ModelAddSignatureDefs(builder, signatureDefs)
+    pass
 
 def ModelStartSignatureDefsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartSignatureDefsVector(builder, numElems):
-    return ModelStartSignatureDefsVector(builder, numElems)
+    pass
 
 def ModelEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ModelEnd(builder)
+    pass

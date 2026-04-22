@@ -19,10 +19,10 @@ class WhileOptions(object):
     @classmethod
     def GetRootAsWhileOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def WhileOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # WhileOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class WhileOptions(object):
 
     # WhileOptions
     def CondSubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # WhileOptions
     def BodySubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def WhileOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    WhileOptionsStart(builder)
+    pass
 
 def WhileOptionsAddCondSubgraphIndex(builder, condSubgraphIndex):
-    builder.PrependInt32Slot(0, condSubgraphIndex, 0)
+    pass
 
 def AddCondSubgraphIndex(builder, condSubgraphIndex):
-    WhileOptionsAddCondSubgraphIndex(builder, condSubgraphIndex)
+    pass
 
 def WhileOptionsAddBodySubgraphIndex(builder, bodySubgraphIndex):
-    builder.PrependInt32Slot(1, bodySubgraphIndex, 0)
+    pass
 
 def AddBodySubgraphIndex(builder, bodySubgraphIndex):
-    WhileOptionsAddBodySubgraphIndex(builder, bodySubgraphIndex)
+    pass
 
 def WhileOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return WhileOptionsEnd(builder)
+    pass

@@ -19,10 +19,10 @@ class Int32Vector(object):
     @classmethod
     def GetRootAsInt32Vector(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def Int32VectorBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # Int32Vector
     def Init(self, buf, pos):
@@ -30,51 +30,40 @@ class Int32Vector(object):
 
     # Int32Vector
     def Values(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 4))
-        return 0
+        pass
 
     # Int32Vector
     def ValuesAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int32Flags, o)
-        return 0
+        pass
 
     # Int32Vector
     def ValuesLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # Int32Vector
     def ValuesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
 def Int32VectorStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    Int32VectorStart(builder)
+    pass
 
 def Int32VectorAddValues(builder, values):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(values), 0)
+    pass
 
 def AddValues(builder, values):
-    Int32VectorAddValues(builder, values)
+    pass
 
 def Int32VectorStartValuesVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartValuesVector(builder, numElems):
-    return Int32VectorStartValuesVector(builder, numElems)
+    pass
 
 def Int32VectorEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return Int32VectorEnd(builder)
+    pass

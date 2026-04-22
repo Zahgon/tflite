@@ -19,10 +19,10 @@ class BidirectionalSequenceLSTMOptions(object):
     @classmethod
     def GetRootAsBidirectionalSequenceLSTMOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def BidirectionalSequenceLSTMOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # BidirectionalSequenceLSTMOptions
     def Init(self, buf, pos):
@@ -37,83 +37,68 @@ class BidirectionalSequenceLSTMOptions(object):
 
     # BidirectionalSequenceLSTMOptions
     def CellClip(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Float32Flags, o + self._tab.Pos)
-        return 0.0
+        pass
 
     # BidirectionalSequenceLSTMOptions
     def ProjClip(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Float32Flags, o + self._tab.Pos)
-        return 0.0
+        pass
 
     # BidirectionalSequenceLSTMOptions
     def MergeOutputs(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # BidirectionalSequenceLSTMOptions
     def TimeMajor(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return True
+        pass
 
     # BidirectionalSequenceLSTMOptions
     def AsymmetricQuantizeInputs(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def BidirectionalSequenceLSTMOptionsStart(builder):
-    builder.StartObject(6)
+    pass
 
 def Start(builder):
-    BidirectionalSequenceLSTMOptionsStart(builder)
+    pass
 
 def BidirectionalSequenceLSTMOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(0, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    BidirectionalSequenceLSTMOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def BidirectionalSequenceLSTMOptionsAddCellClip(builder, cellClip):
-    builder.PrependFloat32Slot(1, cellClip, 0.0)
+    pass
 
 def AddCellClip(builder, cellClip):
-    BidirectionalSequenceLSTMOptionsAddCellClip(builder, cellClip)
+    pass
 
 def BidirectionalSequenceLSTMOptionsAddProjClip(builder, projClip):
-    builder.PrependFloat32Slot(2, projClip, 0.0)
+    pass
 
 def AddProjClip(builder, projClip):
-    BidirectionalSequenceLSTMOptionsAddProjClip(builder, projClip)
+    pass
 
 def BidirectionalSequenceLSTMOptionsAddMergeOutputs(builder, mergeOutputs):
-    builder.PrependBoolSlot(3, mergeOutputs, 0)
+    pass
 
 def AddMergeOutputs(builder, mergeOutputs):
-    BidirectionalSequenceLSTMOptionsAddMergeOutputs(builder, mergeOutputs)
+    pass
 
 def BidirectionalSequenceLSTMOptionsAddTimeMajor(builder, timeMajor):
-    builder.PrependBoolSlot(4, timeMajor, 1)
+    pass
 
 def AddTimeMajor(builder, timeMajor):
-    BidirectionalSequenceLSTMOptionsAddTimeMajor(builder, timeMajor)
+    pass
 
 def BidirectionalSequenceLSTMOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    builder.PrependBoolSlot(5, asymmetricQuantizeInputs, 0)
+    pass
 
 def AddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    BidirectionalSequenceLSTMOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs)
+    pass
 
 def BidirectionalSequenceLSTMOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return BidirectionalSequenceLSTMOptionsEnd(builder)
+    pass

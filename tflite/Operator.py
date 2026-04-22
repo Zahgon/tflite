@@ -19,10 +19,10 @@ class Operator(object):
     @classmethod
     def GetRootAsOperator(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def OperatorBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # Operator
     def Init(self, buf, pos):
@@ -59,8 +59,7 @@ class Operator(object):
 
     # Operator
     def InputsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # Operator
     def Outputs(self, j):
@@ -86,8 +85,7 @@ class Operator(object):
 
     # Operator
     def OutputsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
     # Operator
     def BuiltinOptionsType(self):
@@ -108,252 +106,198 @@ class Operator(object):
 
     # Operator
     def CustomOptions(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Uint8Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 1))
-        return 0
+        pass
 
     # Operator
     def CustomOptionsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Uint8Flags, o)
-        return 0
+        pass
 
     # Operator
     def CustomOptionsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # Operator
     def CustomOptionsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        return o == 0
+        pass
 
     # Operator
     def CustomOptionsFormat(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(16))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # Operator
     def MutatingVariableInputs(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.BoolFlags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 1))
-        return 0
+        pass
 
     # Operator
     def MutatingVariableInputsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.BoolFlags, o)
-        return 0
+        pass
 
     # Operator
     def MutatingVariableInputsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # Operator
     def MutatingVariableInputsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
-        return o == 0
+        pass
 
     # Operator
     def Intermediates(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(20))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 4))
-        return 0
+        pass
 
     # Operator
     def IntermediatesAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(20))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int32Flags, o)
-        return 0
+        pass
 
     # Operator
     def IntermediatesLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(20))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # Operator
     def IntermediatesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(20))
-        return o == 0
+        pass
 
     # Operator
     def LargeCustomOptionsOffset(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(22))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Uint64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # Operator
     def LargeCustomOptionsSize(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(24))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Uint64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # Operator
     def BuiltinOptions2Type(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(26))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Uint8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # Operator
     def BuiltinOptions2(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(28))
-        if o != 0:
-            from flatbuffers.table import Table
-            obj = Table(bytearray(), 0)
-            self._tab.Union(obj, o)
-            return obj
-        return None
+        pass
 
     # Operator
     def DebugMetadataIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(30))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return -1
+        pass
 
 def OperatorStart(builder):
-    builder.StartObject(14)
+    pass
 
 def Start(builder):
-    OperatorStart(builder)
+    pass
 
 def OperatorAddOpcodeIndex(builder, opcodeIndex):
-    builder.PrependUint32Slot(0, opcodeIndex, 0)
+    pass
 
 def AddOpcodeIndex(builder, opcodeIndex):
-    OperatorAddOpcodeIndex(builder, opcodeIndex)
+    pass
 
 def OperatorAddInputs(builder, inputs):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(inputs), 0)
+    pass
 
 def AddInputs(builder, inputs):
-    OperatorAddInputs(builder, inputs)
+    pass
 
 def OperatorStartInputsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartInputsVector(builder, numElems):
-    return OperatorStartInputsVector(builder, numElems)
+    pass
 
 def OperatorAddOutputs(builder, outputs):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(outputs), 0)
+    pass
 
 def AddOutputs(builder, outputs):
-    OperatorAddOutputs(builder, outputs)
+    pass
 
 def OperatorStartOutputsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartOutputsVector(builder, numElems):
-    return OperatorStartOutputsVector(builder, numElems)
+    pass
 
 def OperatorAddBuiltinOptionsType(builder, builtinOptionsType):
-    builder.PrependUint8Slot(3, builtinOptionsType, 0)
+    pass
 
 def AddBuiltinOptionsType(builder, builtinOptionsType):
-    OperatorAddBuiltinOptionsType(builder, builtinOptionsType)
+    pass
 
 def OperatorAddBuiltinOptions(builder, builtinOptions):
-    builder.PrependUOffsetTRelativeSlot(4, flatbuffers.number_types.UOffsetTFlags.py_type(builtinOptions), 0)
+    pass
 
 def AddBuiltinOptions(builder, builtinOptions):
-    OperatorAddBuiltinOptions(builder, builtinOptions)
+    pass
 
 def OperatorAddCustomOptions(builder, customOptions):
-    builder.PrependUOffsetTRelativeSlot(5, flatbuffers.number_types.UOffsetTFlags.py_type(customOptions), 0)
+    pass
 
 def AddCustomOptions(builder, customOptions):
-    OperatorAddCustomOptions(builder, customOptions)
+    pass
 
 def OperatorStartCustomOptionsVector(builder, numElems):
-    return builder.StartVector(1, numElems, 1)
+    pass
 
 def StartCustomOptionsVector(builder, numElems):
-    return OperatorStartCustomOptionsVector(builder, numElems)
+    pass
 
 def OperatorAddCustomOptionsFormat(builder, customOptionsFormat):
-    builder.PrependInt8Slot(6, customOptionsFormat, 0)
+    pass
 
 def AddCustomOptionsFormat(builder, customOptionsFormat):
-    OperatorAddCustomOptionsFormat(builder, customOptionsFormat)
+    pass
 
 def OperatorAddMutatingVariableInputs(builder, mutatingVariableInputs):
-    builder.PrependUOffsetTRelativeSlot(7, flatbuffers.number_types.UOffsetTFlags.py_type(mutatingVariableInputs), 0)
+    pass
 
 def AddMutatingVariableInputs(builder, mutatingVariableInputs):
-    OperatorAddMutatingVariableInputs(builder, mutatingVariableInputs)
+    pass
 
 def OperatorStartMutatingVariableInputsVector(builder, numElems):
-    return builder.StartVector(1, numElems, 1)
+    pass
 
 def StartMutatingVariableInputsVector(builder, numElems):
-    return OperatorStartMutatingVariableInputsVector(builder, numElems)
+    pass
 
 def OperatorAddIntermediates(builder, intermediates):
-    builder.PrependUOffsetTRelativeSlot(8, flatbuffers.number_types.UOffsetTFlags.py_type(intermediates), 0)
+    pass
 
 def AddIntermediates(builder, intermediates):
-    OperatorAddIntermediates(builder, intermediates)
+    pass
 
 def OperatorStartIntermediatesVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartIntermediatesVector(builder, numElems):
-    return OperatorStartIntermediatesVector(builder, numElems)
+    pass
 
 def OperatorAddLargeCustomOptionsOffset(builder, largeCustomOptionsOffset):
-    builder.PrependUint64Slot(9, largeCustomOptionsOffset, 0)
+    pass
 
 def AddLargeCustomOptionsOffset(builder, largeCustomOptionsOffset):
-    OperatorAddLargeCustomOptionsOffset(builder, largeCustomOptionsOffset)
+    pass
 
 def OperatorAddLargeCustomOptionsSize(builder, largeCustomOptionsSize):
-    builder.PrependUint64Slot(10, largeCustomOptionsSize, 0)
+    pass
 
 def AddLargeCustomOptionsSize(builder, largeCustomOptionsSize):
-    OperatorAddLargeCustomOptionsSize(builder, largeCustomOptionsSize)
+    pass
 
 def OperatorAddBuiltinOptions2Type(builder, builtinOptions2Type):
-    builder.PrependUint8Slot(11, builtinOptions2Type, 0)
+    pass
 
 def AddBuiltinOptions2Type(builder, builtinOptions2Type):
-    OperatorAddBuiltinOptions2Type(builder, builtinOptions2Type)
+    pass
 
 def OperatorAddBuiltinOptions2(builder, builtinOptions2):
-    builder.PrependUOffsetTRelativeSlot(12, flatbuffers.number_types.UOffsetTFlags.py_type(builtinOptions2), 0)
+    pass
 
 def AddBuiltinOptions2(builder, builtinOptions2):
-    OperatorAddBuiltinOptions2(builder, builtinOptions2)
+    pass
 
 def OperatorAddDebugMetadataIndex(builder, debugMetadataIndex):
-    builder.PrependInt32Slot(13, debugMetadataIndex, -1)
+    pass
 
 def AddDebugMetadataIndex(builder, debugMetadataIndex):
-    OperatorAddDebugMetadataIndex(builder, debugMetadataIndex)
+    pass
 
 def OperatorEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return OperatorEnd(builder)
+    pass

@@ -19,10 +19,10 @@ class SVDFOptions(object):
     @classmethod
     def GetRootAsSVDFOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def SVDFOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # SVDFOptions
     def Init(self, buf, pos):
@@ -30,10 +30,7 @@ class SVDFOptions(object):
 
     # SVDFOptions
     def Rank(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # SVDFOptions
     def FusedActivationFunction(self):
@@ -44,37 +41,34 @@ class SVDFOptions(object):
 
     # SVDFOptions
     def AsymmetricQuantizeInputs(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def SVDFOptionsStart(builder):
-    builder.StartObject(3)
+    pass
 
 def Start(builder):
-    SVDFOptionsStart(builder)
+    pass
 
 def SVDFOptionsAddRank(builder, rank):
-    builder.PrependInt32Slot(0, rank, 0)
+    pass
 
 def AddRank(builder, rank):
-    SVDFOptionsAddRank(builder, rank)
+    pass
 
 def SVDFOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(1, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    SVDFOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def SVDFOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    builder.PrependBoolSlot(2, asymmetricQuantizeInputs, 0)
+    pass
 
 def AddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    SVDFOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs)
+    pass
 
 def SVDFOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return SVDFOptionsEnd(builder)
+    pass

@@ -19,10 +19,10 @@ class CumsumOptions(object):
     @classmethod
     def GetRootAsCumsumOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def CumsumOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # CumsumOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class CumsumOptions(object):
 
     # CumsumOptions
     def Exclusive(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # CumsumOptions
     def Reverse(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def CumsumOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    CumsumOptionsStart(builder)
+    pass
 
 def CumsumOptionsAddExclusive(builder, exclusive):
-    builder.PrependBoolSlot(0, exclusive, 0)
+    pass
 
 def AddExclusive(builder, exclusive):
-    CumsumOptionsAddExclusive(builder, exclusive)
+    pass
 
 def CumsumOptionsAddReverse(builder, reverse):
-    builder.PrependBoolSlot(1, reverse, 0)
+    pass
 
 def AddReverse(builder, reverse):
-    CumsumOptionsAddReverse(builder, reverse)
+    pass
 
 def CumsumOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return CumsumOptionsEnd(builder)
+    pass

@@ -19,10 +19,10 @@ class StablehloWhileOptions(object):
     @classmethod
     def GetRootAsStablehloWhileOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloWhileOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloWhileOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class StablehloWhileOptions(object):
 
     # StablehloWhileOptions
     def CondSubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloWhileOptions
     def BodySubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def StablehloWhileOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    StablehloWhileOptionsStart(builder)
+    pass
 
 def StablehloWhileOptionsAddCondSubgraphIndex(builder, condSubgraphIndex):
-    builder.PrependInt32Slot(0, condSubgraphIndex, 0)
+    pass
 
 def AddCondSubgraphIndex(builder, condSubgraphIndex):
-    StablehloWhileOptionsAddCondSubgraphIndex(builder, condSubgraphIndex)
+    pass
 
 def StablehloWhileOptionsAddBodySubgraphIndex(builder, bodySubgraphIndex):
-    builder.PrependInt32Slot(1, bodySubgraphIndex, 0)
+    pass
 
 def AddBodySubgraphIndex(builder, bodySubgraphIndex):
-    StablehloWhileOptionsAddBodySubgraphIndex(builder, bodySubgraphIndex)
+    pass
 
 def StablehloWhileOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloWhileOptionsEnd(builder)
+    pass

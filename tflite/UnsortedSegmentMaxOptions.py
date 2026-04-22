@@ -19,23 +19,23 @@ class UnsortedSegmentMaxOptions(object):
     @classmethod
     def GetRootAsUnsortedSegmentMaxOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def UnsortedSegmentMaxOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # UnsortedSegmentMaxOptions
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def UnsortedSegmentMaxOptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    UnsortedSegmentMaxOptionsStart(builder)
+    pass
 
 def UnsortedSegmentMaxOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return UnsortedSegmentMaxOptionsEnd(builder)
+    pass

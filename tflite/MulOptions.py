@@ -19,10 +19,10 @@ class MulOptions(object):
     @classmethod
     def GetRootAsMulOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def MulOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # MulOptions
     def Init(self, buf, pos):
@@ -36,19 +36,19 @@ class MulOptions(object):
         return 0
 
 def MulOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    MulOptionsStart(builder)
+    pass
 
 def MulOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(0, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    MulOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def MulOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return MulOptionsEnd(builder)
+    pass

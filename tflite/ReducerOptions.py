@@ -19,10 +19,10 @@ class ReducerOptions(object):
     @classmethod
     def GetRootAsReducerOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def ReducerOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # ReducerOptions
     def Init(self, buf, pos):
@@ -30,25 +30,22 @@ class ReducerOptions(object):
 
     # ReducerOptions
     def KeepDims(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def ReducerOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    ReducerOptionsStart(builder)
+    pass
 
 def ReducerOptionsAddKeepDims(builder, keepDims):
-    builder.PrependBoolSlot(0, keepDims, 0)
+    pass
 
 def AddKeepDims(builder, keepDims):
-    ReducerOptionsAddKeepDims(builder, keepDims)
+    pass
 
 def ReducerOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ReducerOptionsEnd(builder)
+    pass

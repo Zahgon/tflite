@@ -19,10 +19,10 @@ class SubGraph(object):
     @classmethod
     def GetRootAsSubGraph(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def SubGraphBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # SubGraph
     def Init(self, buf, pos):
@@ -43,15 +43,11 @@ class SubGraph(object):
 
     # SubGraph
     def TensorsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # SubGraph
     def TensorsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # SubGraph
     def Inputs(self, j):
@@ -77,8 +73,7 @@ class SubGraph(object):
 
     # SubGraph
     def InputsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # SubGraph
     def Outputs(self, j):
@@ -104,8 +99,7 @@ class SubGraph(object):
 
     # SubGraph
     def OutputsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
     # SubGraph
     def Operators(self, j):
@@ -129,8 +123,7 @@ class SubGraph(object):
 
     # SubGraph
     def OperatorsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        return o == 0
+        pass
 
     # SubGraph
     def Name(self):
@@ -141,79 +134,76 @@ class SubGraph(object):
 
     # SubGraph
     def DebugMetadataIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return -1
+        pass
 
 def SubGraphStart(builder):
-    builder.StartObject(6)
+    pass
 
 def Start(builder):
-    SubGraphStart(builder)
+    pass
 
 def SubGraphAddTensors(builder, tensors):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(tensors), 0)
+    pass
 
 def AddTensors(builder, tensors):
-    SubGraphAddTensors(builder, tensors)
+    pass
 
 def SubGraphStartTensorsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartTensorsVector(builder, numElems):
-    return SubGraphStartTensorsVector(builder, numElems)
+    pass
 
 def SubGraphAddInputs(builder, inputs):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(inputs), 0)
+    pass
 
 def AddInputs(builder, inputs):
-    SubGraphAddInputs(builder, inputs)
+    pass
 
 def SubGraphStartInputsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartInputsVector(builder, numElems):
-    return SubGraphStartInputsVector(builder, numElems)
+    pass
 
 def SubGraphAddOutputs(builder, outputs):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(outputs), 0)
+    pass
 
 def AddOutputs(builder, outputs):
-    SubGraphAddOutputs(builder, outputs)
+    pass
 
 def SubGraphStartOutputsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartOutputsVector(builder, numElems):
-    return SubGraphStartOutputsVector(builder, numElems)
+    pass
 
 def SubGraphAddOperators(builder, operators):
-    builder.PrependUOffsetTRelativeSlot(3, flatbuffers.number_types.UOffsetTFlags.py_type(operators), 0)
+    pass
 
 def AddOperators(builder, operators):
-    SubGraphAddOperators(builder, operators)
+    pass
 
 def SubGraphStartOperatorsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartOperatorsVector(builder, numElems):
-    return SubGraphStartOperatorsVector(builder, numElems)
+    pass
 
 def SubGraphAddName(builder, name):
-    builder.PrependUOffsetTRelativeSlot(4, flatbuffers.number_types.UOffsetTFlags.py_type(name), 0)
+    pass
 
 def AddName(builder, name):
-    SubGraphAddName(builder, name)
+    pass
 
 def SubGraphAddDebugMetadataIndex(builder, debugMetadataIndex):
-    builder.PrependInt32Slot(5, debugMetadataIndex, -1)
+    pass
 
 def AddDebugMetadataIndex(builder, debugMetadataIndex):
-    SubGraphAddDebugMetadataIndex(builder, debugMetadataIndex)
+    pass
 
 def SubGraphEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return SubGraphEnd(builder)
+    pass

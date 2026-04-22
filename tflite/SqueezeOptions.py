@@ -19,10 +19,10 @@ class SqueezeOptions(object):
     @classmethod
     def GetRootAsSqueezeOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def SqueezeOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # SqueezeOptions
     def Init(self, buf, pos):
@@ -30,51 +30,40 @@ class SqueezeOptions(object):
 
     # SqueezeOptions
     def SqueezeDims(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 4))
-        return 0
+        pass
 
     # SqueezeOptions
     def SqueezeDimsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int32Flags, o)
-        return 0
+        pass
 
     # SqueezeOptions
     def SqueezeDimsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # SqueezeOptions
     def SqueezeDimsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
 def SqueezeOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    SqueezeOptionsStart(builder)
+    pass
 
 def SqueezeOptionsAddSqueezeDims(builder, squeezeDims):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(squeezeDims), 0)
+    pass
 
 def AddSqueezeDims(builder, squeezeDims):
-    SqueezeOptionsAddSqueezeDims(builder, squeezeDims)
+    pass
 
 def SqueezeOptionsStartSqueezeDimsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartSqueezeDimsVector(builder, numElems):
-    return SqueezeOptionsStartSqueezeDimsVector(builder, numElems)
+    pass
 
 def SqueezeOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return SqueezeOptionsEnd(builder)
+    pass

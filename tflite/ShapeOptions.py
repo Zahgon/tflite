@@ -19,10 +19,10 @@ class ShapeOptions(object):
     @classmethod
     def GetRootAsShapeOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def ShapeOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # ShapeOptions
     def Init(self, buf, pos):
@@ -30,25 +30,22 @@ class ShapeOptions(object):
 
     # ShapeOptions
     def OutType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def ShapeOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    ShapeOptionsStart(builder)
+    pass
 
 def ShapeOptionsAddOutType(builder, outType):
-    builder.PrependInt8Slot(0, outType, 0)
+    pass
 
 def AddOutType(builder, outType):
-    ShapeOptionsAddOutType(builder, outType)
+    pass
 
 def ShapeOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ShapeOptionsEnd(builder)
+    pass

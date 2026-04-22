@@ -19,10 +19,10 @@ class RandomOptions(object):
     @classmethod
     def GetRootAsRandomOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def RandomOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # RandomOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class RandomOptions(object):
 
     # RandomOptions
     def Seed(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # RandomOptions
     def Seed2(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def RandomOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    RandomOptionsStart(builder)
+    pass
 
 def RandomOptionsAddSeed(builder, seed):
-    builder.PrependInt64Slot(0, seed, 0)
+    pass
 
 def AddSeed(builder, seed):
-    RandomOptionsAddSeed(builder, seed)
+    pass
 
 def RandomOptionsAddSeed2(builder, seed2):
-    builder.PrependInt64Slot(1, seed2, 0)
+    pass
 
 def AddSeed2(builder, seed2):
-    RandomOptionsAddSeed2(builder, seed2)
+    pass
 
 def RandomOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return RandomOptionsEnd(builder)
+    pass

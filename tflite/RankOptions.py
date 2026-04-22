@@ -19,23 +19,23 @@ class RankOptions(object):
     @classmethod
     def GetRootAsRankOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def RankOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # RankOptions
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def RankOptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    RankOptionsStart(builder)
+    pass
 
 def RankOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return RankOptionsEnd(builder)
+    pass

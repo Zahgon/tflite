@@ -19,10 +19,10 @@ class StablehloCustomCallOptions(object):
     @classmethod
     def GetRootAsStablehloCustomCallOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloCustomCallOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloCustomCallOptions
     def Init(self, buf, pos):
@@ -30,142 +30,108 @@ class StablehloCustomCallOptions(object):
 
     # StablehloCustomCallOptions
     def CallTargetName(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.String(o + self._tab.Pos)
-        return None
+        pass
 
     # StablehloCustomCallOptions
     def HasSideEffect(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # StablehloCustomCallOptions
     def BackendConfig(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.String(o + self._tab.Pos)
-        return None
+        pass
 
     # StablehloCustomCallOptions
     def ApiVersion(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloCustomCallOptions
     def CalledComputations(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 4))
-        return 0
+        pass
 
     # StablehloCustomCallOptions
     def CalledComputationsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int32Flags, o)
-        return 0
+        pass
 
     # StablehloCustomCallOptions
     def CalledComputationsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloCustomCallOptions
     def CalledComputationsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        return o == 0
+        pass
 
     # StablehloCustomCallOptions
     def CustomAttributes(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Uint8Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 1))
-        return 0
+        pass
 
     # StablehloCustomCallOptions
     def CustomAttributesAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Uint8Flags, o)
-        return 0
+        pass
 
     # StablehloCustomCallOptions
     def CustomAttributesLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloCustomCallOptions
     def CustomAttributesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        return o == 0
+        pass
 
 def StablehloCustomCallOptionsStart(builder):
-    builder.StartObject(6)
+    pass
 
 def Start(builder):
-    StablehloCustomCallOptionsStart(builder)
+    pass
 
 def StablehloCustomCallOptionsAddCallTargetName(builder, callTargetName):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(callTargetName), 0)
+    pass
 
 def AddCallTargetName(builder, callTargetName):
-    StablehloCustomCallOptionsAddCallTargetName(builder, callTargetName)
+    pass
 
 def StablehloCustomCallOptionsAddHasSideEffect(builder, hasSideEffect):
-    builder.PrependBoolSlot(1, hasSideEffect, 0)
+    pass
 
 def AddHasSideEffect(builder, hasSideEffect):
-    StablehloCustomCallOptionsAddHasSideEffect(builder, hasSideEffect)
+    pass
 
 def StablehloCustomCallOptionsAddBackendConfig(builder, backendConfig):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(backendConfig), 0)
+    pass
 
 def AddBackendConfig(builder, backendConfig):
-    StablehloCustomCallOptionsAddBackendConfig(builder, backendConfig)
+    pass
 
 def StablehloCustomCallOptionsAddApiVersion(builder, apiVersion):
-    builder.PrependInt32Slot(3, apiVersion, 0)
+    pass
 
 def AddApiVersion(builder, apiVersion):
-    StablehloCustomCallOptionsAddApiVersion(builder, apiVersion)
+    pass
 
 def StablehloCustomCallOptionsAddCalledComputations(builder, calledComputations):
-    builder.PrependUOffsetTRelativeSlot(4, flatbuffers.number_types.UOffsetTFlags.py_type(calledComputations), 0)
+    pass
 
 def AddCalledComputations(builder, calledComputations):
-    StablehloCustomCallOptionsAddCalledComputations(builder, calledComputations)
+    pass
 
 def StablehloCustomCallOptionsStartCalledComputationsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartCalledComputationsVector(builder, numElems):
-    return StablehloCustomCallOptionsStartCalledComputationsVector(builder, numElems)
+    pass
 
 def StablehloCustomCallOptionsAddCustomAttributes(builder, customAttributes):
-    builder.PrependUOffsetTRelativeSlot(5, flatbuffers.number_types.UOffsetTFlags.py_type(customAttributes), 0)
+    pass
 
 def AddCustomAttributes(builder, customAttributes):
-    StablehloCustomCallOptionsAddCustomAttributes(builder, customAttributes)
+    pass
 
 def StablehloCustomCallOptionsStartCustomAttributesVector(builder, numElems):
-    return builder.StartVector(1, numElems, 1)
+    pass
 
 def StartCustomAttributesVector(builder, numElems):
-    return StablehloCustomCallOptionsStartCustomAttributesVector(builder, numElems)
+    pass
 
 def StablehloCustomCallOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloCustomCallOptionsEnd(builder)
+    pass

@@ -19,10 +19,10 @@ class StablehloIotaOptions(object):
     @classmethod
     def GetRootAsStablehloIotaOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloIotaOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloIotaOptions
     def Init(self, buf, pos):
@@ -30,25 +30,22 @@ class StablehloIotaOptions(object):
 
     # StablehloIotaOptions
     def IotaDimension(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def StablehloIotaOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    StablehloIotaOptionsStart(builder)
+    pass
 
 def StablehloIotaOptionsAddIotaDimension(builder, iotaDimension):
-    builder.PrependInt64Slot(0, iotaDimension, 0)
+    pass
 
 def AddIotaDimension(builder, iotaDimension):
-    StablehloIotaOptionsAddIotaDimension(builder, iotaDimension)
+    pass
 
 def StablehloIotaOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloIotaOptionsEnd(builder)
+    pass

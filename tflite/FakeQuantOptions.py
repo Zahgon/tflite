@@ -19,10 +19,10 @@ class FakeQuantOptions(object):
     @classmethod
     def GetRootAsFakeQuantOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def FakeQuantOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # FakeQuantOptions
     def Init(self, buf, pos):
@@ -44,50 +44,44 @@ class FakeQuantOptions(object):
 
     # FakeQuantOptions
     def NumBits(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # FakeQuantOptions
     def NarrowRange(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def FakeQuantOptionsStart(builder):
-    builder.StartObject(4)
+    pass
 
 def Start(builder):
-    FakeQuantOptionsStart(builder)
+    pass
 
 def FakeQuantOptionsAddMin(builder, min):
-    builder.PrependFloat32Slot(0, min, 0.0)
+    pass
 
 def AddMin(builder, min):
-    FakeQuantOptionsAddMin(builder, min)
+    pass
 
 def FakeQuantOptionsAddMax(builder, max):
-    builder.PrependFloat32Slot(1, max, 0.0)
+    pass
 
 def AddMax(builder, max):
-    FakeQuantOptionsAddMax(builder, max)
+    pass
 
 def FakeQuantOptionsAddNumBits(builder, numBits):
-    builder.PrependInt32Slot(2, numBits, 0)
+    pass
 
 def AddNumBits(builder, numBits):
-    FakeQuantOptionsAddNumBits(builder, numBits)
+    pass
 
 def FakeQuantOptionsAddNarrowRange(builder, narrowRange):
-    builder.PrependBoolSlot(3, narrowRange, 0)
+    pass
 
 def AddNarrowRange(builder, narrowRange):
-    FakeQuantOptionsAddNarrowRange(builder, narrowRange)
+    pass
 
 def FakeQuantOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return FakeQuantOptionsEnd(builder)
+    pass

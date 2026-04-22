@@ -19,10 +19,10 @@ class StablehloGatherOptions(object):
     @classmethod
     def GetRootAsStablehloGatherOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloGatherOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloGatherOptions
     def Init(self, buf, pos):
@@ -30,194 +30,144 @@ class StablehloGatherOptions(object):
 
     # StablehloGatherOptions
     def OffsetDims(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloGatherOptions
     def OffsetDimsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloGatherOptions
     def OffsetDimsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloGatherOptions
     def OffsetDimsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # StablehloGatherOptions
     def CollapsedSliceDims(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloGatherOptions
     def CollapsedSliceDimsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloGatherOptions
     def CollapsedSliceDimsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloGatherOptions
     def CollapsedSliceDimsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # StablehloGatherOptions
     def StartIndexMap(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloGatherOptions
     def StartIndexMapAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloGatherOptions
     def StartIndexMapLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloGatherOptions
     def StartIndexMapIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
     # StablehloGatherOptions
     def IndexVectorDim(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloGatherOptions
     def SliceSizes(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloGatherOptions
     def SliceSizesAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloGatherOptions
     def SliceSizesLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloGatherOptions
     def SliceSizesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        return o == 0
+        pass
 
     # StablehloGatherOptions
     def IndicesAreSorted(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def StablehloGatherOptionsStart(builder):
-    builder.StartObject(6)
+    pass
 
 def Start(builder):
-    StablehloGatherOptionsStart(builder)
+    pass
 
 def StablehloGatherOptionsAddOffsetDims(builder, offsetDims):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(offsetDims), 0)
+    pass
 
 def AddOffsetDims(builder, offsetDims):
-    StablehloGatherOptionsAddOffsetDims(builder, offsetDims)
+    pass
 
 def StablehloGatherOptionsStartOffsetDimsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartOffsetDimsVector(builder, numElems):
-    return StablehloGatherOptionsStartOffsetDimsVector(builder, numElems)
+    pass
 
 def StablehloGatherOptionsAddCollapsedSliceDims(builder, collapsedSliceDims):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(collapsedSliceDims), 0)
+    pass
 
 def AddCollapsedSliceDims(builder, collapsedSliceDims):
-    StablehloGatherOptionsAddCollapsedSliceDims(builder, collapsedSliceDims)
+    pass
 
 def StablehloGatherOptionsStartCollapsedSliceDimsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartCollapsedSliceDimsVector(builder, numElems):
-    return StablehloGatherOptionsStartCollapsedSliceDimsVector(builder, numElems)
+    pass
 
 def StablehloGatherOptionsAddStartIndexMap(builder, startIndexMap):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(startIndexMap), 0)
+    pass
 
 def AddStartIndexMap(builder, startIndexMap):
-    StablehloGatherOptionsAddStartIndexMap(builder, startIndexMap)
+    pass
 
 def StablehloGatherOptionsStartStartIndexMapVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartStartIndexMapVector(builder, numElems):
-    return StablehloGatherOptionsStartStartIndexMapVector(builder, numElems)
+    pass
 
 def StablehloGatherOptionsAddIndexVectorDim(builder, indexVectorDim):
-    builder.PrependInt64Slot(3, indexVectorDim, 0)
+    pass
 
 def AddIndexVectorDim(builder, indexVectorDim):
-    StablehloGatherOptionsAddIndexVectorDim(builder, indexVectorDim)
+    pass
 
 def StablehloGatherOptionsAddSliceSizes(builder, sliceSizes):
-    builder.PrependUOffsetTRelativeSlot(4, flatbuffers.number_types.UOffsetTFlags.py_type(sliceSizes), 0)
+    pass
 
 def AddSliceSizes(builder, sliceSizes):
-    StablehloGatherOptionsAddSliceSizes(builder, sliceSizes)
+    pass
 
 def StablehloGatherOptionsStartSliceSizesVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartSliceSizesVector(builder, numElems):
-    return StablehloGatherOptionsStartSliceSizesVector(builder, numElems)
+    pass
 
 def StablehloGatherOptionsAddIndicesAreSorted(builder, indicesAreSorted):
-    builder.PrependBoolSlot(5, indicesAreSorted, 0)
+    pass
 
 def AddIndicesAreSorted(builder, indicesAreSorted):
-    StablehloGatherOptionsAddIndicesAreSorted(builder, indicesAreSorted)
+    pass
 
 def StablehloGatherOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloGatherOptionsEnd(builder)
+    pass

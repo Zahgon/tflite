@@ -19,23 +19,23 @@ class PadV2Options(object):
     @classmethod
     def GetRootAsPadV2Options(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def PadV2OptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # PadV2Options
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def PadV2OptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    PadV2OptionsStart(builder)
+    pass
 
 def PadV2OptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return PadV2OptionsEnd(builder)
+    pass

@@ -19,23 +19,23 @@ class SquaredDifferenceOptions(object):
     @classmethod
     def GetRootAsSquaredDifferenceOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def SquaredDifferenceOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # SquaredDifferenceOptions
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def SquaredDifferenceOptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    SquaredDifferenceOptionsStart(builder)
+    pass
 
 def SquaredDifferenceOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return SquaredDifferenceOptionsEnd(builder)
+    pass

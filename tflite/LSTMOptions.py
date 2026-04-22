@@ -19,10 +19,10 @@ class LSTMOptions(object):
     @classmethod
     def GetRootAsLSTMOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def LSTMOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # LSTMOptions
     def Init(self, buf, pos):
@@ -37,70 +37,58 @@ class LSTMOptions(object):
 
     # LSTMOptions
     def CellClip(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Float32Flags, o + self._tab.Pos)
-        return 0.0
+        pass
 
     # LSTMOptions
     def ProjClip(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Float32Flags, o + self._tab.Pos)
-        return 0.0
+        pass
 
     # LSTMOptions
     def KernelType(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int8Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # LSTMOptions
     def AsymmetricQuantizeInputs(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def LSTMOptionsStart(builder):
-    builder.StartObject(5)
+    pass
 
 def Start(builder):
-    LSTMOptionsStart(builder)
+    pass
 
 def LSTMOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(0, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    LSTMOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def LSTMOptionsAddCellClip(builder, cellClip):
-    builder.PrependFloat32Slot(1, cellClip, 0.0)
+    pass
 
 def AddCellClip(builder, cellClip):
-    LSTMOptionsAddCellClip(builder, cellClip)
+    pass
 
 def LSTMOptionsAddProjClip(builder, projClip):
-    builder.PrependFloat32Slot(2, projClip, 0.0)
+    pass
 
 def AddProjClip(builder, projClip):
-    LSTMOptionsAddProjClip(builder, projClip)
+    pass
 
 def LSTMOptionsAddKernelType(builder, kernelType):
-    builder.PrependInt8Slot(3, kernelType, 0)
+    pass
 
 def AddKernelType(builder, kernelType):
-    LSTMOptionsAddKernelType(builder, kernelType)
+    pass
 
 def LSTMOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    builder.PrependBoolSlot(4, asymmetricQuantizeInputs, 0)
+    pass
 
 def AddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs):
-    LSTMOptionsAddAsymmetricQuantizeInputs(builder, asymmetricQuantizeInputs)
+    pass
 
 def LSTMOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return LSTMOptionsEnd(builder)
+    pass

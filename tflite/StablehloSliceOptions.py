@@ -19,10 +19,10 @@ class StablehloSliceOptions(object):
     @classmethod
     def GetRootAsStablehloSliceOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloSliceOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloSliceOptions
     def Init(self, buf, pos):
@@ -30,129 +30,96 @@ class StablehloSliceOptions(object):
 
     # StablehloSliceOptions
     def StartIndices(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloSliceOptions
     def StartIndicesAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloSliceOptions
     def StartIndicesLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloSliceOptions
     def StartIndicesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # StablehloSliceOptions
     def LimitIndices(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloSliceOptions
     def LimitIndicesAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloSliceOptions
     def LimitIndicesLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloSliceOptions
     def LimitIndicesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # StablehloSliceOptions
     def Strides(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloSliceOptions
     def StridesAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloSliceOptions
     def StridesLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloSliceOptions
     def StridesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
 def StablehloSliceOptionsStart(builder):
-    builder.StartObject(3)
+    pass
 
 def Start(builder):
-    StablehloSliceOptionsStart(builder)
+    pass
 
 def StablehloSliceOptionsAddStartIndices(builder, startIndices):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(startIndices), 0)
+    pass
 
 def AddStartIndices(builder, startIndices):
-    StablehloSliceOptionsAddStartIndices(builder, startIndices)
+    pass
 
 def StablehloSliceOptionsStartStartIndicesVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartStartIndicesVector(builder, numElems):
-    return StablehloSliceOptionsStartStartIndicesVector(builder, numElems)
+    pass
 
 def StablehloSliceOptionsAddLimitIndices(builder, limitIndices):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(limitIndices), 0)
+    pass
 
 def AddLimitIndices(builder, limitIndices):
-    StablehloSliceOptionsAddLimitIndices(builder, limitIndices)
+    pass
 
 def StablehloSliceOptionsStartLimitIndicesVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartLimitIndicesVector(builder, numElems):
-    return StablehloSliceOptionsStartLimitIndicesVector(builder, numElems)
+    pass
 
 def StablehloSliceOptionsAddStrides(builder, strides):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(strides), 0)
+    pass
 
 def AddStrides(builder, strides):
-    StablehloSliceOptionsAddStrides(builder, strides)
+    pass
 
 def StablehloSliceOptionsStartStridesVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartStridesVector(builder, numElems):
-    return StablehloSliceOptionsStartStridesVector(builder, numElems)
+    pass
 
 def StablehloSliceOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloSliceOptionsEnd(builder)
+    pass

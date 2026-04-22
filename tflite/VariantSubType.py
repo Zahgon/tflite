@@ -19,10 +19,10 @@ class VariantSubType(object):
     @classmethod
     def GetRootAsVariantSubType(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def VariantSubTypeBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # VariantSubType
     def Init(self, buf, pos):
@@ -52,8 +52,7 @@ class VariantSubType(object):
 
     # VariantSubType
     def ShapeIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # VariantSubType
     def Type(self):
@@ -64,43 +63,40 @@ class VariantSubType(object):
 
     # VariantSubType
     def HasRank(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def VariantSubTypeStart(builder):
-    builder.StartObject(3)
+    pass
 
 def Start(builder):
-    VariantSubTypeStart(builder)
+    pass
 
 def VariantSubTypeAddShape(builder, shape):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(shape), 0)
+    pass
 
 def AddShape(builder, shape):
-    VariantSubTypeAddShape(builder, shape)
+    pass
 
 def VariantSubTypeStartShapeVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartShapeVector(builder, numElems):
-    return VariantSubTypeStartShapeVector(builder, numElems)
+    pass
 
 def VariantSubTypeAddType(builder, type):
-    builder.PrependInt8Slot(1, type, 0)
+    pass
 
 def AddType(builder, type):
-    VariantSubTypeAddType(builder, type)
+    pass
 
 def VariantSubTypeAddHasRank(builder, hasRank):
-    builder.PrependBoolSlot(2, hasRank, 0)
+    pass
 
 def AddHasRank(builder, hasRank):
-    VariantSubTypeAddHasRank(builder, hasRank)
+    pass
 
 def VariantSubTypeEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return VariantSubTypeEnd(builder)
+    pass

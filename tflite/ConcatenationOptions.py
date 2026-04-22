@@ -19,10 +19,10 @@ class ConcatenationOptions(object):
     @classmethod
     def GetRootAsConcatenationOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def ConcatenationOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # ConcatenationOptions
     def Init(self, buf, pos):
@@ -30,10 +30,7 @@ class ConcatenationOptions(object):
 
     # ConcatenationOptions
     def Axis(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # ConcatenationOptions
     def FusedActivationFunction(self):
@@ -43,25 +40,25 @@ class ConcatenationOptions(object):
         return 0
 
 def ConcatenationOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    ConcatenationOptionsStart(builder)
+    pass
 
 def ConcatenationOptionsAddAxis(builder, axis):
-    builder.PrependInt32Slot(0, axis, 0)
+    pass
 
 def AddAxis(builder, axis):
-    ConcatenationOptionsAddAxis(builder, axis)
+    pass
 
 def ConcatenationOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(1, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    ConcatenationOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def ConcatenationOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ConcatenationOptionsEnd(builder)
+    pass

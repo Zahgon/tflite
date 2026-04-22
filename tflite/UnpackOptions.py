@@ -19,10 +19,10 @@ class UnpackOptions(object):
     @classmethod
     def GetRootAsUnpackOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def UnpackOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # UnpackOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class UnpackOptions(object):
 
     # UnpackOptions
     def Num(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # UnpackOptions
     def Axis(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def UnpackOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    UnpackOptionsStart(builder)
+    pass
 
 def UnpackOptionsAddNum(builder, num):
-    builder.PrependInt32Slot(0, num, 0)
+    pass
 
 def AddNum(builder, num):
-    UnpackOptionsAddNum(builder, num)
+    pass
 
 def UnpackOptionsAddAxis(builder, axis):
-    builder.PrependInt32Slot(1, axis, 0)
+    pass
 
 def AddAxis(builder, axis):
-    UnpackOptionsAddAxis(builder, axis)
+    pass
 
 def UnpackOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return UnpackOptionsEnd(builder)
+    pass

@@ -19,10 +19,10 @@ class ResizeNearestNeighborOptions(object):
     @classmethod
     def GetRootAsResizeNearestNeighborOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def ResizeNearestNeighborOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # ResizeNearestNeighborOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class ResizeNearestNeighborOptions(object):
 
     # ResizeNearestNeighborOptions
     def AlignCorners(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # ResizeNearestNeighborOptions
     def HalfPixelCenters(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
 def ResizeNearestNeighborOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    ResizeNearestNeighborOptionsStart(builder)
+    pass
 
 def ResizeNearestNeighborOptionsAddAlignCorners(builder, alignCorners):
-    builder.PrependBoolSlot(0, alignCorners, 0)
+    pass
 
 def AddAlignCorners(builder, alignCorners):
-    ResizeNearestNeighborOptionsAddAlignCorners(builder, alignCorners)
+    pass
 
 def ResizeNearestNeighborOptionsAddHalfPixelCenters(builder, halfPixelCenters):
-    builder.PrependBoolSlot(1, halfPixelCenters, 0)
+    pass
 
 def AddHalfPixelCenters(builder, halfPixelCenters):
-    ResizeNearestNeighborOptionsAddHalfPixelCenters(builder, halfPixelCenters)
+    pass
 
 def ResizeNearestNeighborOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return ResizeNearestNeighborOptionsEnd(builder)
+    pass

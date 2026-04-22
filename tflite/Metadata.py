@@ -19,10 +19,10 @@ class Metadata(object):
     @classmethod
     def GetRootAsMetadata(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def MetadataBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # Metadata
     def Init(self, buf, pos):
@@ -43,25 +43,25 @@ class Metadata(object):
         return 0
 
 def MetadataStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    MetadataStart(builder)
+    pass
 
 def MetadataAddName(builder, name):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(name), 0)
+    pass
 
 def AddName(builder, name):
-    MetadataAddName(builder, name)
+    pass
 
 def MetadataAddBuffer(builder, buffer):
-    builder.PrependUint32Slot(1, buffer, 0)
+    pass
 
 def AddBuffer(builder, buffer):
-    MetadataAddBuffer(builder, buffer)
+    pass
 
 def MetadataEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return MetadataEnd(builder)
+    pass

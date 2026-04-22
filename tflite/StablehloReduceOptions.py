@@ -19,10 +19,10 @@ class StablehloReduceOptions(object):
     @classmethod
     def GetRootAsStablehloReduceOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloReduceOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloReduceOptions
     def Init(self, buf, pos):
@@ -30,64 +30,50 @@ class StablehloReduceOptions(object):
 
     # StablehloReduceOptions
     def Dimensions(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloReduceOptions
     def DimensionsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloReduceOptions
     def DimensionsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloReduceOptions
     def DimensionsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # StablehloReduceOptions
     def BodySubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def StablehloReduceOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    StablehloReduceOptionsStart(builder)
+    pass
 
 def StablehloReduceOptionsAddDimensions(builder, dimensions):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(dimensions), 0)
+    pass
 
 def AddDimensions(builder, dimensions):
-    StablehloReduceOptionsAddDimensions(builder, dimensions)
+    pass
 
 def StablehloReduceOptionsStartDimensionsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartDimensionsVector(builder, numElems):
-    return StablehloReduceOptionsStartDimensionsVector(builder, numElems)
+    pass
 
 def StablehloReduceOptionsAddBodySubgraphIndex(builder, bodySubgraphIndex):
-    builder.PrependInt32Slot(1, bodySubgraphIndex, 0)
+    pass
 
 def AddBodySubgraphIndex(builder, bodySubgraphIndex):
-    StablehloReduceOptionsAddBodySubgraphIndex(builder, bodySubgraphIndex)
+    pass
 
 def StablehloReduceOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloReduceOptionsEnd(builder)
+    pass

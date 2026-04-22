@@ -19,23 +19,23 @@ class QuantizeOptions(object):
     @classmethod
     def GetRootAsQuantizeOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def QuantizeOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # QuantizeOptions
     def Init(self, buf, pos):
         self._tab = flatbuffers.table.Table(buf, pos)
 
 def QuantizeOptionsStart(builder):
-    builder.StartObject(0)
+    pass
 
 def Start(builder):
-    QuantizeOptionsStart(builder)
+    pass
 
 def QuantizeOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return QuantizeOptionsEnd(builder)
+    pass

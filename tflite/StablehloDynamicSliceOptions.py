@@ -19,10 +19,10 @@ class StablehloDynamicSliceOptions(object):
     @classmethod
     def GetRootAsStablehloDynamicSliceOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloDynamicSliceOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloDynamicSliceOptions
     def Init(self, buf, pos):
@@ -30,51 +30,40 @@ class StablehloDynamicSliceOptions(object):
 
     # StablehloDynamicSliceOptions
     def SliceSizes(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloDynamicSliceOptions
     def SliceSizesAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloDynamicSliceOptions
     def SliceSizesLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloDynamicSliceOptions
     def SliceSizesIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
 def StablehloDynamicSliceOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    StablehloDynamicSliceOptionsStart(builder)
+    pass
 
 def StablehloDynamicSliceOptionsAddSliceSizes(builder, sliceSizes):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(sliceSizes), 0)
+    pass
 
 def AddSliceSizes(builder, sliceSizes):
-    StablehloDynamicSliceOptionsAddSliceSizes(builder, sliceSizes)
+    pass
 
 def StablehloDynamicSliceOptionsStartSliceSizesVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartSliceSizesVector(builder, numElems):
-    return StablehloDynamicSliceOptionsStartSliceSizesVector(builder, numElems)
+    pass
 
 def StablehloDynamicSliceOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloDynamicSliceOptionsEnd(builder)
+    pass

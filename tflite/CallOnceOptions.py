@@ -19,10 +19,10 @@ class CallOnceOptions(object):
     @classmethod
     def GetRootAsCallOnceOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def CallOnceOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # CallOnceOptions
     def Init(self, buf, pos):
@@ -30,25 +30,22 @@ class CallOnceOptions(object):
 
     # CallOnceOptions
     def InitSubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def CallOnceOptionsStart(builder):
-    builder.StartObject(1)
+    pass
 
 def Start(builder):
-    CallOnceOptionsStart(builder)
+    pass
 
 def CallOnceOptionsAddInitSubgraphIndex(builder, initSubgraphIndex):
-    builder.PrependInt32Slot(0, initSubgraphIndex, 0)
+    pass
 
 def AddInitSubgraphIndex(builder, initSubgraphIndex):
-    CallOnceOptionsAddInitSubgraphIndex(builder, initSubgraphIndex)
+    pass
 
 def CallOnceOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return CallOnceOptionsEnd(builder)
+    pass

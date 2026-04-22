@@ -19,10 +19,10 @@ class Pool2DOptions(object):
     @classmethod
     def GetRootAsPool2DOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def Pool2DOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # Pool2DOptions
     def Init(self, buf, pos):
@@ -51,17 +51,11 @@ class Pool2DOptions(object):
 
     # Pool2DOptions
     def FilterWidth(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # Pool2DOptions
     def FilterHeight(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # Pool2DOptions
     def FusedActivationFunction(self):
@@ -71,49 +65,49 @@ class Pool2DOptions(object):
         return 0
 
 def Pool2DOptionsStart(builder):
-    builder.StartObject(6)
+    pass
 
 def Start(builder):
-    Pool2DOptionsStart(builder)
+    pass
 
 def Pool2DOptionsAddPadding(builder, padding):
-    builder.PrependInt8Slot(0, padding, 0)
+    pass
 
 def AddPadding(builder, padding):
-    Pool2DOptionsAddPadding(builder, padding)
+    pass
 
 def Pool2DOptionsAddStrideW(builder, strideW):
-    builder.PrependInt32Slot(1, strideW, 0)
+    pass
 
 def AddStrideW(builder, strideW):
-    Pool2DOptionsAddStrideW(builder, strideW)
+    pass
 
 def Pool2DOptionsAddStrideH(builder, strideH):
-    builder.PrependInt32Slot(2, strideH, 0)
+    pass
 
 def AddStrideH(builder, strideH):
-    Pool2DOptionsAddStrideH(builder, strideH)
+    pass
 
 def Pool2DOptionsAddFilterWidth(builder, filterWidth):
-    builder.PrependInt32Slot(3, filterWidth, 0)
+    pass
 
 def AddFilterWidth(builder, filterWidth):
-    Pool2DOptionsAddFilterWidth(builder, filterWidth)
+    pass
 
 def Pool2DOptionsAddFilterHeight(builder, filterHeight):
-    builder.PrependInt32Slot(4, filterHeight, 0)
+    pass
 
 def AddFilterHeight(builder, filterHeight):
-    Pool2DOptionsAddFilterHeight(builder, filterHeight)
+    pass
 
 def Pool2DOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(5, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    Pool2DOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def Pool2DOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return Pool2DOptionsEnd(builder)
+    pass

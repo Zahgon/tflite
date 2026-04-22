@@ -19,10 +19,10 @@ class TensorMap(object):
     @classmethod
     def GetRootAsTensorMap(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def TensorMapBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # TensorMap
     def Init(self, buf, pos):
@@ -37,31 +37,28 @@ class TensorMap(object):
 
     # TensorMap
     def TensorIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Uint32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def TensorMapStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    TensorMapStart(builder)
+    pass
 
 def TensorMapAddName(builder, name):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(name), 0)
+    pass
 
 def AddName(builder, name):
-    TensorMapAddName(builder, name)
+    pass
 
 def TensorMapAddTensorIndex(builder, tensorIndex):
-    builder.PrependUint32Slot(1, tensorIndex, 0)
+    pass
 
 def AddTensorIndex(builder, tensorIndex):
-    TensorMapAddTensorIndex(builder, tensorIndex)
+    pass
 
 def TensorMapEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return TensorMapEnd(builder)
+    pass

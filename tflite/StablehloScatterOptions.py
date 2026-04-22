@@ -19,10 +19,10 @@ class StablehloScatterOptions(object):
     @classmethod
     def GetRootAsStablehloScatterOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloScatterOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloScatterOptions
     def Init(self, buf, pos):
@@ -30,181 +30,136 @@ class StablehloScatterOptions(object):
 
     # StablehloScatterOptions
     def IndicesAreSorted(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # StablehloScatterOptions
     def UpdateWindowDims(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloScatterOptions
     def UpdateWindowDimsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloScatterOptions
     def UpdateWindowDimsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloScatterOptions
     def UpdateWindowDimsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # StablehloScatterOptions
     def InsertedWindowDims(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloScatterOptions
     def InsertedWindowDimsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloScatterOptions
     def InsertedWindowDimsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloScatterOptions
     def InsertedWindowDimsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
     # StablehloScatterOptions
     def ScatterDimsToOperandDims(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloScatterOptions
     def ScatterDimsToOperandDimsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloScatterOptions
     def ScatterDimsToOperandDimsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloScatterOptions
     def ScatterDimsToOperandDimsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        return o == 0
+        pass
 
     # StablehloScatterOptions
     def IndexVectorDim(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # StablehloScatterOptions
     def UniqueIndices(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(14))
-        if o != 0:
-            return bool(self._tab.Get(flatbuffers.number_types.BoolFlags, o + self._tab.Pos))
-        return False
+        pass
 
     # StablehloScatterOptions
     def UpdateComputationSubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(16))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def StablehloScatterOptionsStart(builder):
-    builder.StartObject(7)
+    pass
 
 def Start(builder):
-    StablehloScatterOptionsStart(builder)
+    pass
 
 def StablehloScatterOptionsAddIndicesAreSorted(builder, indicesAreSorted):
-    builder.PrependBoolSlot(0, indicesAreSorted, 0)
+    pass
 
 def AddIndicesAreSorted(builder, indicesAreSorted):
-    StablehloScatterOptionsAddIndicesAreSorted(builder, indicesAreSorted)
+    pass
 
 def StablehloScatterOptionsAddUpdateWindowDims(builder, updateWindowDims):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(updateWindowDims), 0)
+    pass
 
 def AddUpdateWindowDims(builder, updateWindowDims):
-    StablehloScatterOptionsAddUpdateWindowDims(builder, updateWindowDims)
+    pass
 
 def StablehloScatterOptionsStartUpdateWindowDimsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartUpdateWindowDimsVector(builder, numElems):
-    return StablehloScatterOptionsStartUpdateWindowDimsVector(builder, numElems)
+    pass
 
 def StablehloScatterOptionsAddInsertedWindowDims(builder, insertedWindowDims):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(insertedWindowDims), 0)
+    pass
 
 def AddInsertedWindowDims(builder, insertedWindowDims):
-    StablehloScatterOptionsAddInsertedWindowDims(builder, insertedWindowDims)
+    pass
 
 def StablehloScatterOptionsStartInsertedWindowDimsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartInsertedWindowDimsVector(builder, numElems):
-    return StablehloScatterOptionsStartInsertedWindowDimsVector(builder, numElems)
+    pass
 
 def StablehloScatterOptionsAddScatterDimsToOperandDims(builder, scatterDimsToOperandDims):
-    builder.PrependUOffsetTRelativeSlot(3, flatbuffers.number_types.UOffsetTFlags.py_type(scatterDimsToOperandDims), 0)
+    pass
 
 def AddScatterDimsToOperandDims(builder, scatterDimsToOperandDims):
-    StablehloScatterOptionsAddScatterDimsToOperandDims(builder, scatterDimsToOperandDims)
+    pass
 
 def StablehloScatterOptionsStartScatterDimsToOperandDimsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartScatterDimsToOperandDimsVector(builder, numElems):
-    return StablehloScatterOptionsStartScatterDimsToOperandDimsVector(builder, numElems)
+    pass
 
 def StablehloScatterOptionsAddIndexVectorDim(builder, indexVectorDim):
-    builder.PrependInt64Slot(4, indexVectorDim, 0)
+    pass
 
 def AddIndexVectorDim(builder, indexVectorDim):
-    StablehloScatterOptionsAddIndexVectorDim(builder, indexVectorDim)
+    pass
 
 def StablehloScatterOptionsAddUniqueIndices(builder, uniqueIndices):
-    builder.PrependBoolSlot(5, uniqueIndices, 0)
+    pass
 
 def AddUniqueIndices(builder, uniqueIndices):
-    StablehloScatterOptionsAddUniqueIndices(builder, uniqueIndices)
+    pass
 
 def StablehloScatterOptionsAddUpdateComputationSubgraphIndex(builder, updateComputationSubgraphIndex):
-    builder.PrependInt32Slot(6, updateComputationSubgraphIndex, 0)
+    pass
 
 def AddUpdateComputationSubgraphIndex(builder, updateComputationSubgraphIndex):
-    StablehloScatterOptionsAddUpdateComputationSubgraphIndex(builder, updateComputationSubgraphIndex)
+    pass
 
 def StablehloScatterOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloScatterOptionsEnd(builder)
+    pass

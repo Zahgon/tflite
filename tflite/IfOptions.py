@@ -19,10 +19,10 @@ class IfOptions(object):
     @classmethod
     def GetRootAsIfOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def IfOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # IfOptions
     def Init(self, buf, pos):
@@ -30,38 +30,32 @@ class IfOptions(object):
 
     # IfOptions
     def ThenSubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # IfOptions
     def ElseSubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def IfOptionsStart(builder):
-    builder.StartObject(2)
+    pass
 
 def Start(builder):
-    IfOptionsStart(builder)
+    pass
 
 def IfOptionsAddThenSubgraphIndex(builder, thenSubgraphIndex):
-    builder.PrependInt32Slot(0, thenSubgraphIndex, 0)
+    pass
 
 def AddThenSubgraphIndex(builder, thenSubgraphIndex):
-    IfOptionsAddThenSubgraphIndex(builder, thenSubgraphIndex)
+    pass
 
 def IfOptionsAddElseSubgraphIndex(builder, elseSubgraphIndex):
-    builder.PrependInt32Slot(1, elseSubgraphIndex, 0)
+    pass
 
 def AddElseSubgraphIndex(builder, elseSubgraphIndex):
-    IfOptionsAddElseSubgraphIndex(builder, elseSubgraphIndex)
+    pass
 
 def IfOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return IfOptionsEnd(builder)
+    pass

@@ -19,10 +19,10 @@ class StablehloDotGeneralOptions(object):
     @classmethod
     def GetRootAsStablehloDotGeneralOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def StablehloDotGeneralOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # StablehloDotGeneralOptions
     def Init(self, buf, pos):
@@ -30,207 +30,152 @@ class StablehloDotGeneralOptions(object):
 
     # StablehloDotGeneralOptions
     def LhsBatchingDimensions(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def LhsBatchingDimensionsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def LhsBatchingDimensionsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def LhsBatchingDimensionsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # StablehloDotGeneralOptions
     def RhsBatchingDimensions(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def RhsBatchingDimensionsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def RhsBatchingDimensionsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def RhsBatchingDimensionsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # StablehloDotGeneralOptions
     def LhsContractingDimensions(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def LhsContractingDimensionsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def LhsContractingDimensionsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def LhsContractingDimensionsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        return o == 0
+        pass
 
     # StablehloDotGeneralOptions
     def RhsContractingDimensions(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Int64Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 8))
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def RhsContractingDimensionsAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Int64Flags, o)
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def RhsContractingDimensionsLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def RhsContractingDimensionsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        return o == 0
+        pass
 
     # StablehloDotGeneralOptions
     def PrecisionConfig(self, j):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            a = self._tab.Vector(o)
-            return self._tab.Get(flatbuffers.number_types.Uint32Flags, a + flatbuffers.number_types.UOffsetTFlags.py_type(j * 4))
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def PrecisionConfigAsNumpy(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.GetVectorAsNumpy(flatbuffers.number_types.Uint32Flags, o)
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def PrecisionConfigLength(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.VectorLen(o)
-        return 0
+        pass
 
     # StablehloDotGeneralOptions
     def PrecisionConfigIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        return o == 0
+        pass
 
 def StablehloDotGeneralOptionsStart(builder):
-    builder.StartObject(5)
+    pass
 
 def Start(builder):
-    StablehloDotGeneralOptionsStart(builder)
+    pass
 
 def StablehloDotGeneralOptionsAddLhsBatchingDimensions(builder, lhsBatchingDimensions):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(lhsBatchingDimensions), 0)
+    pass
 
 def AddLhsBatchingDimensions(builder, lhsBatchingDimensions):
-    StablehloDotGeneralOptionsAddLhsBatchingDimensions(builder, lhsBatchingDimensions)
+    pass
 
 def StablehloDotGeneralOptionsStartLhsBatchingDimensionsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartLhsBatchingDimensionsVector(builder, numElems):
-    return StablehloDotGeneralOptionsStartLhsBatchingDimensionsVector(builder, numElems)
+    pass
 
 def StablehloDotGeneralOptionsAddRhsBatchingDimensions(builder, rhsBatchingDimensions):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(rhsBatchingDimensions), 0)
+    pass
 
 def AddRhsBatchingDimensions(builder, rhsBatchingDimensions):
-    StablehloDotGeneralOptionsAddRhsBatchingDimensions(builder, rhsBatchingDimensions)
+    pass
 
 def StablehloDotGeneralOptionsStartRhsBatchingDimensionsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartRhsBatchingDimensionsVector(builder, numElems):
-    return StablehloDotGeneralOptionsStartRhsBatchingDimensionsVector(builder, numElems)
+    pass
 
 def StablehloDotGeneralOptionsAddLhsContractingDimensions(builder, lhsContractingDimensions):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(lhsContractingDimensions), 0)
+    pass
 
 def AddLhsContractingDimensions(builder, lhsContractingDimensions):
-    StablehloDotGeneralOptionsAddLhsContractingDimensions(builder, lhsContractingDimensions)
+    pass
 
 def StablehloDotGeneralOptionsStartLhsContractingDimensionsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartLhsContractingDimensionsVector(builder, numElems):
-    return StablehloDotGeneralOptionsStartLhsContractingDimensionsVector(builder, numElems)
+    pass
 
 def StablehloDotGeneralOptionsAddRhsContractingDimensions(builder, rhsContractingDimensions):
-    builder.PrependUOffsetTRelativeSlot(3, flatbuffers.number_types.UOffsetTFlags.py_type(rhsContractingDimensions), 0)
+    pass
 
 def AddRhsContractingDimensions(builder, rhsContractingDimensions):
-    StablehloDotGeneralOptionsAddRhsContractingDimensions(builder, rhsContractingDimensions)
+    pass
 
 def StablehloDotGeneralOptionsStartRhsContractingDimensionsVector(builder, numElems):
-    return builder.StartVector(8, numElems, 8)
+    pass
 
 def StartRhsContractingDimensionsVector(builder, numElems):
-    return StablehloDotGeneralOptionsStartRhsContractingDimensionsVector(builder, numElems)
+    pass
 
 def StablehloDotGeneralOptionsAddPrecisionConfig(builder, precisionConfig):
-    builder.PrependUOffsetTRelativeSlot(4, flatbuffers.number_types.UOffsetTFlags.py_type(precisionConfig), 0)
+    pass
 
 def AddPrecisionConfig(builder, precisionConfig):
-    StablehloDotGeneralOptionsAddPrecisionConfig(builder, precisionConfig)
+    pass
 
 def StablehloDotGeneralOptionsStartPrecisionConfigVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartPrecisionConfigVector(builder, numElems):
-    return StablehloDotGeneralOptionsStartPrecisionConfigVector(builder, numElems)
+    pass
 
 def StablehloDotGeneralOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return StablehloDotGeneralOptionsEnd(builder)
+    pass

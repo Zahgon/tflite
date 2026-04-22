@@ -19,10 +19,10 @@ class SignatureDef(object):
     @classmethod
     def GetRootAsSignatureDef(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def SignatureDefBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # SignatureDef
     def Init(self, buf, pos):
@@ -50,8 +50,7 @@ class SignatureDef(object):
 
     # SignatureDef
     def InputsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(4))
-        return o == 0
+        pass
 
     # SignatureDef
     def Outputs(self, j):
@@ -75,67 +74,60 @@ class SignatureDef(object):
 
     # SignatureDef
     def OutputsIsNone(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(6))
-        return o == 0
+        pass
 
     # SignatureDef
     def SignatureKey(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(8))
-        if o != 0:
-            return self._tab.String(o + self._tab.Pos)
-        return None
+        pass
 
     # SignatureDef
     def SubgraphIndex(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(12))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Uint32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
 def SignatureDefStart(builder):
-    builder.StartObject(5)
+    pass
 
 def Start(builder):
-    SignatureDefStart(builder)
+    pass
 
 def SignatureDefAddInputs(builder, inputs):
-    builder.PrependUOffsetTRelativeSlot(0, flatbuffers.number_types.UOffsetTFlags.py_type(inputs), 0)
+    pass
 
 def AddInputs(builder, inputs):
-    SignatureDefAddInputs(builder, inputs)
+    pass
 
 def SignatureDefStartInputsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartInputsVector(builder, numElems):
-    return SignatureDefStartInputsVector(builder, numElems)
+    pass
 
 def SignatureDefAddOutputs(builder, outputs):
-    builder.PrependUOffsetTRelativeSlot(1, flatbuffers.number_types.UOffsetTFlags.py_type(outputs), 0)
+    pass
 
 def AddOutputs(builder, outputs):
-    SignatureDefAddOutputs(builder, outputs)
+    pass
 
 def SignatureDefStartOutputsVector(builder, numElems):
-    return builder.StartVector(4, numElems, 4)
+    pass
 
 def StartOutputsVector(builder, numElems):
-    return SignatureDefStartOutputsVector(builder, numElems)
+    pass
 
 def SignatureDefAddSignatureKey(builder, signatureKey):
-    builder.PrependUOffsetTRelativeSlot(2, flatbuffers.number_types.UOffsetTFlags.py_type(signatureKey), 0)
+    pass
 
 def AddSignatureKey(builder, signatureKey):
-    SignatureDefAddSignatureKey(builder, signatureKey)
+    pass
 
 def SignatureDefAddSubgraphIndex(builder, subgraphIndex):
-    builder.PrependUint32Slot(4, subgraphIndex, 0)
+    pass
 
 def AddSubgraphIndex(builder, subgraphIndex):
-    SignatureDefAddSubgraphIndex(builder, subgraphIndex)
+    pass
 
 def SignatureDefEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return SignatureDefEnd(builder)
+    pass

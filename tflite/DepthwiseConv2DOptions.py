@@ -19,10 +19,10 @@ class DepthwiseConv2DOptions(object):
     @classmethod
     def GetRootAsDepthwiseConv2DOptions(cls, buf, offset=0):
         """This method is deprecated. Please switch to GetRootAs."""
-        return cls.GetRootAs(buf, offset)
+        pass
     @classmethod
     def DepthwiseConv2DOptionsBufferHasIdentifier(cls, buf, offset, size_prefixed=False):
-        return flatbuffers.util.BufferHasIdentifier(buf, offset, b"\x54\x46\x4C\x33", size_prefixed=size_prefixed)
+        pass
 
     # DepthwiseConv2DOptions
     def Init(self, buf, pos):
@@ -51,10 +51,7 @@ class DepthwiseConv2DOptions(object):
 
     # DepthwiseConv2DOptions
     def DepthMultiplier(self):
-        o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(10))
-        if o != 0:
-            return self._tab.Get(flatbuffers.number_types.Int32Flags, o + self._tab.Pos)
-        return 0
+        pass
 
     # DepthwiseConv2DOptions
     def FusedActivationFunction(self):
@@ -78,55 +75,55 @@ class DepthwiseConv2DOptions(object):
         return 1
 
 def DepthwiseConv2DOptionsStart(builder):
-    builder.StartObject(7)
+    pass
 
 def Start(builder):
-    DepthwiseConv2DOptionsStart(builder)
+    pass
 
 def DepthwiseConv2DOptionsAddPadding(builder, padding):
-    builder.PrependInt8Slot(0, padding, 0)
+    pass
 
 def AddPadding(builder, padding):
-    DepthwiseConv2DOptionsAddPadding(builder, padding)
+    pass
 
 def DepthwiseConv2DOptionsAddStrideW(builder, strideW):
-    builder.PrependInt32Slot(1, strideW, 0)
+    pass
 
 def AddStrideW(builder, strideW):
-    DepthwiseConv2DOptionsAddStrideW(builder, strideW)
+    pass
 
 def DepthwiseConv2DOptionsAddStrideH(builder, strideH):
-    builder.PrependInt32Slot(2, strideH, 0)
+    pass
 
 def AddStrideH(builder, strideH):
-    DepthwiseConv2DOptionsAddStrideH(builder, strideH)
+    pass
 
 def DepthwiseConv2DOptionsAddDepthMultiplier(builder, depthMultiplier):
-    builder.PrependInt32Slot(3, depthMultiplier, 0)
+    pass
 
 def AddDepthMultiplier(builder, depthMultiplier):
-    DepthwiseConv2DOptionsAddDepthMultiplier(builder, depthMultiplier)
+    pass
 
 def DepthwiseConv2DOptionsAddFusedActivationFunction(builder, fusedActivationFunction):
-    builder.PrependInt8Slot(4, fusedActivationFunction, 0)
+    pass
 
 def AddFusedActivationFunction(builder, fusedActivationFunction):
-    DepthwiseConv2DOptionsAddFusedActivationFunction(builder, fusedActivationFunction)
+    pass
 
 def DepthwiseConv2DOptionsAddDilationWFactor(builder, dilationWFactor):
-    builder.PrependInt32Slot(5, dilationWFactor, 1)
+    pass
 
 def AddDilationWFactor(builder, dilationWFactor):
-    DepthwiseConv2DOptionsAddDilationWFactor(builder, dilationWFactor)
+    pass
 
 def DepthwiseConv2DOptionsAddDilationHFactor(builder, dilationHFactor):
-    builder.PrependInt32Slot(6, dilationHFactor, 1)
+    pass
 
 def AddDilationHFactor(builder, dilationHFactor):
-    DepthwiseConv2DOptionsAddDilationHFactor(builder, dilationHFactor)
+    pass
 
 def DepthwiseConv2DOptionsEnd(builder):
-    return builder.EndObject()
+    pass
 
 def End(builder):
-    return DepthwiseConv2DOptionsEnd(builder)
+    pass
